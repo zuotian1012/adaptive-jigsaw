@@ -1,0 +1,3 @@
+[submodule "third_party/Zolver"]
+	path = third_party/Zolver
+	url = https://github.com/Kawaboongawa/Zolver.git
