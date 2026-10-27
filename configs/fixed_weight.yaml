@@ -1,0 +1,18 @@
+# 配置模板；权重仅为初始示例，特征代价归一化规则待定义。
+experiment:
+  name: fixed_weight
+  seed: 42
+data:
+  raw_dir: data/raw
+  prepared_dir: data/prepared
+  split_file: null
+solver:
+  name: zolver
+  source_dir: third_party/zolver
+  upstream_commit: null
+matching:
+  mode: fixed
+  color_weight: 0.5
+  shape_weight: 0.5
+output:
+  run_dir: runs/fixed_weight

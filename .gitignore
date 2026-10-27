@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local experiment artifacts (keep directory placeholders)
+/data/*
+!/data/.gitkeep
+/checkpoints/*
+!/checkpoints/.gitkeep
+/runs/*
+!/runs/.gitkeep
+
+# Local settings
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+# 配置模板，尚未接入执行逻辑。路径相对于项目根目录。
+experiment:
+  name: baseline
+  seed: 42
+data:
+  raw_dir: data/raw
+  prepared_dir: data/prepared
+  split_file: null  # 待生成并冻结数据划分
+solver:
+  name: zolver
+  source_dir: third_party/zolver
+  upstream_commit: null  # 集成时填写实际提交 SHA
+matching:
+  mode: original  # 保留上游评分，不替换为固定/自适应权重
+output:
+  run_dir: runs/baseline
