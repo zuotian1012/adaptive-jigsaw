@@ -3,7 +3,12 @@ from __future__ import annotations
 import json
 from pathlib import Path
 import shutil
-from .mismatch import ROOT, read, write, digest
+from .mismatch import ROOT, read, digest
+
+
+def write(path, value):
+    """Write canonical LF text so recorded hashes survive Git checkouts."""
+    Path(path).write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8", newline="\n")
 
 
 def portable(value, root=ROOT):
@@ -55,7 +60,7 @@ def export(suite:Path, analysis:Path, destination:Path):
             timed=Path(timeout['run_dir'])
             save_json(timed/'result.json',target/'timeout_result.json')
             log=timed/'solver.log';source(log)
-            (target/'timeout_log_excerpt.txt').write_text('Last 100 lines; full log SHA256 is recorded in provenance.json.\n'+portable('\n'.join(log.read_text(encoding='utf-8').splitlines()[-100:])),encoding='utf-8')
+            (target/'timeout_log_excerpt.txt').write_text('Last 100 lines; full log SHA256 is recorded in provenance.json.\n'+portable('\n'.join(log.read_text(encoding='utf-8').splitlines()[-100:])),encoding='utf-8',newline='\n')
     save_json(suite/'state.json',destination/'suite_state.json')
     diag=destination/'mismatch';diag.mkdir()
     for name in ('summary.json','probe_selection.json','edge_rank_details.json','first_error_scores.json','shape_resolution.json','strategy_probes.json','probe_runs.json','verification.json'):
