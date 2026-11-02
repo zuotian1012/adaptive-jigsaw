@@ -8,8 +8,8 @@ data:
   split_file: null  # 待生成并冻结数据划分
 solver:
   name: zolver
-  source_dir: third_party/zolver
-  upstream_commit: null  # 集成时填写实际提交 SHA
+  source_dir: third_party/Zolver
+  upstream_commit: c1bfa2f3a2cf75a38a1fbc7480d41d518884e658
 matching:
   mode: original  # 保留上游评分，不替换为固定/自适应权重
 output:

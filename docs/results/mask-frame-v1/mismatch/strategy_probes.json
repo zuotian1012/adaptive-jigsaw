@@ -1,0 +1,16 @@
+{
+  "naive_connected_edge_probe": {
+    "strategy": "NAIVE",
+    "selected_connected_edge": true,
+    "selected_score": 1.0,
+    "available_unconnected_score": 2.0
+  },
+  "fallback_argument_probe": {
+    "requested_fallback": "FILL",
+    "actual_strategy": [
+      "NAIVE"
+    ],
+    "restored_strategy": "BORDER"
+  },
+  "scope": "Minimal source behavior probes; no baseline modifications."
+}

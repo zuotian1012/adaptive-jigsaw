@@ -1,0 +1,17 @@
+{
+  "status": "complete",
+  "grids": {
+    "4": {
+      "status": "audited",
+      "run_dir": "runs/large-baseline-20261031T124239Z-65e0febc"
+    },
+    "8": {
+      "status": "audited",
+      "run_dir": "runs/large-baseline-20261031T125408Z-a6c5ced1"
+    },
+    "16": {
+      "status": "audited",
+      "run_dir": "runs/large-baseline-20261031T125413Z-9618db25"
+    }
+  }
+}

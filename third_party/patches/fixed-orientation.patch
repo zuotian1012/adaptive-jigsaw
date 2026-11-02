@@ -1,0 +1,191 @@
+diff --git a/Puzzle/Mover.py b/Puzzle/Mover.py
+index ea3be51..fcee5c4 100644
+--- a/Puzzle/Mover.py
++++ b/Puzzle/Mover.py
+@@ -3,7 +3,7 @@ import numpy as np
+ from .utils import rotate, angle_between
+ 
+ 
+-def stick_pieces(bloc_e, p, e, final_stick=False):
++def stick_pieces(bloc_e, p, e, final_stick=False, allow_rotation=True):
+     """
+     Stick an edge of a piece to the bloc of already resolved pieces
+ 
+@@ -15,6 +15,14 @@ def stick_pieces(bloc_e, p, e, final_stick=False):
+     # Translation vector
+     translation = np.subtract(bloc_e.shape[0], e.shape[-1])
+ 
++    if not allow_rotation:
++        # Preserve the input raster exactly: integer translation, no resampling.
++        for edge in p.edges_:
++            edge.shape += translation
++        if final_stick:
++            p.translate(int(translation[1]), int(translation[0]))
++        return
++
+     # Compute angle between the two edges
+     vec_bloc = np.subtract(bloc_e.shape[0], bloc_e.shape[-1])
+     vec_piece = np.subtract(e.shape[0], e.shape[-1])
+diff --git a/Puzzle/Puzzle.py b/Puzzle/Puzzle.py
+index bd4fc39..88a93ee 100644
+--- a/Puzzle/Puzzle.py
++++ b/Puzzle/Puzzle.py
+@@ -41,9 +41,10 @@ class Puzzle:
+         if self.viewer:
+             self.viewer.addLog(args)
+ 
+-    def __init__(self, path, viewer=None, green_screen=False):
++    def __init__(self, path, viewer=None, green_screen=False, allow_rotation=True):
+         """Extract information of pieces in the img at `path` and start computation of the solution"""
+ 
++        self.allow_rotation = allow_rotation
+         self.pieces_ = None
+         factor = 0.40
+         while self.pieces_ is None:
+@@ -51,6 +52,9 @@ class Puzzle:
+             self.extract = Extractor(path, viewer, green_screen, factor)
+             self.pieces_ = self.extract.extract()
+ 
++        if not self.allow_rotation:
++            for piece in self.pieces_:
++                self.set_input_directions(piece)
+         self.border_pieces = [p for p in self.pieces_ if p.is_border]
+         self.non_border_pieces = [p for p in self.pieces_ if not p.is_border]
+         self.viewer = viewer
+@@ -64,6 +68,23 @@ class Puzzle:
+         )
+         self.extremum = (-1, -1, 1, 1)
+ 
++    @staticmethod
++    def set_input_directions(piece):
++        """Name edges in image axes without moving any geometry or pixels."""
++        mids = np.array([(e.shape[0] + e.shape[-1]) / 2 for e in piece.edges_])
++        normals = mids - mids.mean(axis=0)
++        assigned = []
++        for nx, ny in normals:
++            if abs(nx) == abs(ny):
++                raise ValueError("Ambiguous fixed-orientation edge direction")
++            assigned.append((Directions.E if nx > 0 else Directions.W)
++                            if abs(nx) > abs(ny)
++                            else (Directions.S if ny > 0 else Directions.N))
++        if len(set(assigned)) != 4:
++            raise ValueError("Fixed orientation requires four distinct image-facing edges")
++        for edge, direction in zip(piece.edges_, assigned):
++            edge.direction = direction
++
+     def solve_puzzle(self):
+         self.log(">>> START solving puzzle")
+ 
+@@ -75,10 +96,17 @@ class Puzzle:
+         # Start by a corner piece
+         for piece in border_pieces:
+             if piece.number_of_border() > 1:
++                if not self.allow_rotation and not (
++                    piece.edge_in_direction(Directions.S).connected
++                    and piece.edge_in_direction(Directions.W).connected
++                ):
++                    continue
+                 connected_pieces.append(piece)
+                 border_pieces.remove(piece)
+                 break
+ 
++        if not connected_pieces:
++            raise ValueError("No starting corner compatible with the orientation constraint")
+         self.log("Number of border pieces: ", len(border_pieces) + 1)
+ 
+         self.export_pieces(
+@@ -94,7 +122,7 @@ class Puzzle:
+         start_piece.coord = (0, 0)
+         self.corner_pos = [((0, 0), start_piece)]  # we start with a corner
+ 
+-        for i in range(4):
++        for i in range(4 if self.allow_rotation else 0):
+             if (
+                 start_piece.edge_in_direction(Directions.S).connected
+                 and start_piece.edge_in_direction(Directions.W).connected
+@@ -201,7 +229,8 @@ class Puzzle:
+                 self.edge_to_piece[best_e],
+             )
+ 
+-            stick_pieces(block_best_e, best_p, best_e, final_stick=True)
++            stick_pieces(block_best_e, best_p, best_e, final_stick=True,
++                         allow_rotation=self.allow_rotation)
+ 
+             self.update_direction(block_best_e, best_p, best_e)
+             self.connect_piece(
+@@ -259,9 +288,11 @@ class Puzzle:
+             for piece, edge in edges_to_test:
+                 if not e.is_compatible(edge):
+                     continue
++                if not self.allow_rotation and edge.direction != get_opposite_direction(e.direction):
++                    continue
+                 for e2 in piece.edges_:
+                     e2.backup_shape()
+-                stick_pieces(e, piece, edge)
++                stick_pieces(e, piece, edge, allow_rotation=self.allow_rotation)
+                 if self.green_:
+                     diff_e[edge] = real_edge_compute(edge, e)
+                 else:
+@@ -320,9 +351,10 @@ class Puzzle:
+             for best_coord in best_coords:
+                 for c, neighbor in best_coord:
+                     for p in left_piece:
+-                        for rotation in range(4):
++                        for rotation in range(4 if self.allow_rotation else 1):
+                             diff_score = 0
+-                            p.rotate_edges(1)
++                            if self.allow_rotation:
++                                p.rotate_edges(1)
+                             last_test = None, None
+                             for block_c, block_p in neighbor:
+                                 direction_exposed = Directions(sub_tuple(c, block_c))
+@@ -375,9 +407,10 @@ class Puzzle:
+ 
+             for c, neighbor in best_coord:
+                 for p in left_piece:
+-                    for rotation in range(4):
++                    for rotation in range(4 if self.allow_rotation else 1):
+                         diff_score = 0
+-                        p.rotate_edges(1)
++                        if self.allow_rotation:
++                            p.rotate_edges(1)
+                         block_c, block_p = neighbor
+ 
+                         direction_exposed = Directions(sub_tuple(c, block_c))
+@@ -440,9 +473,11 @@ class Puzzle:
+             for piece, edge in edges_to_test:
+                 if not e.is_compatible(edge):
+                     continue
++                if not self.allow_rotation and edge.direction != get_opposite_direction(e.direction):
++                    continue
+                 for e2 in piece.edges_:
+                     e2.backup_shape()
+-                stick_pieces(e, piece, edge)
++                stick_pieces(e, piece, edge, allow_rotation=self.allow_rotation)
+                 if self.green_:
+                     diff_e[edge] = real_edge_compute(edge, e)
+                 else:
+@@ -456,6 +491,10 @@ class Puzzle:
+         """Update the direction of the edge after matching it"""
+ 
+         opp = get_opposite_direction(e.direction)
++        if not self.allow_rotation:
++            if best_e.direction != opp:
++                raise ValueError("Cannot connect edges without rotating the piece")
++            return
+         step = step_direction(opp, best_e.direction)
+         for edge in best_p.edges_:
+             edge.direction = rotate_direction(edge.direction, step)
+@@ -531,7 +570,11 @@ class Puzzle:
+                     e.shape[ip] += (-minX, -minY)
+ 
+         for p in self.pieces_:
+-            p.translate(minX, minY)
++            if self.allow_rotation:
++                p.translate(minX, minY)
++            else:
++                # Pixel keys are (row, column); contours are (x, y).
++                p.translate(-minY, -minX)
+ 
+     def export_pieces(
+         self,

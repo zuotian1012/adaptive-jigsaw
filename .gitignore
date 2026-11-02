@@ -12,6 +12,12 @@ htmlcov/
 build/
 dist/
 
+# Local document/presentation builds and generated deliverables.
+# Publish selected final deliverables separately, not this entire working set.
+/.codex-build/
+/output/
+node_modules/
+
 # Local experiment artifacts (keep directory placeholders)
 /data/*
 !/data/.gitkeep

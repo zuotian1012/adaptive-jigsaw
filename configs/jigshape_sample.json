@@ -1,0 +1,35 @@
+{
+  "repo_id": "ShawnLi02/JigShape-Train",
+  "revision": "636aee0513ce75488f455555d1ad8f595c5c5044",
+  "sample_id": "DIV2K_0001",
+  "split": "train",
+  "grid_size": 4,
+  "license": "CC-BY-4.0 (repository declaration; retain source attribution)",
+  "files": [
+    {
+      "path": "train/grid_4x4/DIV2K_0001/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "7d7ba20664c2f437f41ca8659abcaf81380a2429"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0001/layout.png",
+      "size": 597902,
+      "sha256": "771f55a05ad95eb47ea8c1519470c30f923730ae0736e0beab41cdf986af33d5"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0001/source.png",
+      "size": 572398,
+      "sha256": "193a18895ddb9e8960d3c77034596a5e0f2536329da528c189dec458606c10af"
+    },
+    {
+      "path": "README.md",
+      "size": 4348,
+      "git_blob_sha1": "b95646a0d6d2683b9fe6c04c319199ec8e7f3e94"
+    },
+    {
+      "path": "split_index.json",
+      "size": 688478,
+      "git_blob_sha1": "7185e80f7c492f665ae0f5d251a342bd4b629d54"
+    }
+  ]
+}

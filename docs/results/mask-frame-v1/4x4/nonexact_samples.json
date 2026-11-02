@@ -1,0 +1,732 @@
+{
+  "samples": [
+    {
+      "sample_id": "DIV2K_0034",
+      "dataset": "DIV2K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 4.60124810016714,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124241Z-a06524e0"
+    },
+    {
+      "sample_id": "DIV2K_0339",
+      "dataset": "DIV2K",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.8305430999025702,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124247Z-60485b2d"
+    },
+    {
+      "sample_id": "DIV2K_0657",
+      "dataset": "DIV2K",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.6082270999904722,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124259Z-7d0fbbe2"
+    },
+    {
+      "sample_id": "DIV2K_0833",
+      "dataset": "DIV2K",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.707411899929866,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124306Z-012a67cf"
+    },
+    {
+      "sample_id": "DIV8K_0128",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 4.009224300039932,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124312Z-45edf8b2"
+    },
+    {
+      "sample_id": "DIV8K_1133",
+      "dataset": "DIV8K",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.765794799895957,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124339Z-5caae1a7"
+    },
+    {
+      "sample_id": "Unsplash_-uzgaA9LfNw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 4.278140899958089,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124403Z-5373d9cc"
+    },
+    {
+      "sample_id": "Unsplash_1F8dQPHe6OI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 4.06458880007267,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124418Z-c1c57fa8"
+    },
+    {
+      "sample_id": "Unsplash_1rzZXCr0vFI",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.5344279001001269,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124423Z-fc649895"
+    },
+    {
+      "sample_id": "Unsplash_1vNkzc0nPKY",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.5046037998981774,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124425Z-0dfa9c0e"
+    },
+    {
+      "sample_id": "Unsplash_7CQVBNo7uvM",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 11,
+      "correct_directed_adjacencies": 22,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 5.756302800029516,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124512Z-614355db"
+    },
+    {
+      "sample_id": "Unsplash_84YI_5TWAiU",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.012067999923601747,
+      "error": "ValueError: Piece 3: Expected one foreground component, found 5",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_BnoPHOgbf9M",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 4.111927399877459,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124559Z-3e8bb20e"
+    },
+    {
+      "sample_id": "Unsplash_C2yqyXU9r3k",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 4.183983899885789,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124604Z-c92fe31f"
+    },
+    {
+      "sample_id": "Unsplash_CJbjLRV3Le0",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.015581900021061301,
+      "error": "ValueError: Piece 6: Expected one foreground component, found 12",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_DbTK5qgxo9U",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 3.913472000043839,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124616Z-44e54586"
+    },
+    {
+      "sample_id": "Unsplash_EWpsHYyDL34",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 12,
+      "correct_directed_adjacencies": 32,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.585418500006199,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124625Z-141f0224"
+    },
+    {
+      "sample_id": "Unsplash_Eh9XI5v5ws0",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.5446492000482976,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124631Z-5600882e"
+    },
+    {
+      "sample_id": "Unsplash_I1vgh8AJr94",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.01715750014409423,
+      "error": "ValueError: Piece 10: Expected one foreground component, found 2",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_IyclqtcaHiU",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 1,
+      "correct_directed_adjacencies": 12,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 5.646112899994478,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124700Z-c579e9f4"
+    },
+    {
+      "sample_id": "Unsplash_Ji8-hGno4rA",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.4468201000709087,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124705Z-c6281e40"
+    },
+    {
+      "sample_id": "Unsplash_LziO0mzXwQo",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.5097093000076711,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124729Z-e9233ef5"
+    },
+    {
+      "sample_id": "Unsplash_N5hP0vbZO1g",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 2,
+      "correct_directed_adjacencies": 20,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 5.625570099800825,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124742Z-123837bc"
+    },
+    {
+      "sample_id": "Unsplash_NCpD5mHUVv8",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.612703999970108,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124746Z-9827f118"
+    },
+    {
+      "sample_id": "Unsplash_NTWPWWpUE08",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.591867399867624,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124748Z-33f9f395"
+    },
+    {
+      "sample_id": "Unsplash_OX750uiId6U",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.4666340998373926,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124756Z-fed5c746"
+    },
+    {
+      "sample_id": "Unsplash_Og_MdHmMUjM",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.652974999975413,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124757Z-49253719"
+    },
+    {
+      "sample_id": "Unsplash_PCFpVF2cT58",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.008131299866363406,
+      "error": "ValueError: Piece 0: Expected one foreground component, found 16",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_PDrbgSNIDt4",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.609025199897587,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124802Z-a1291d70"
+    },
+    {
+      "sample_id": "Unsplash_QbUPNes7IlI",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 13,
+      "correct_directed_adjacencies": 30,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.66837380011566,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124816Z-19fa5103"
+    },
+    {
+      "sample_id": "Unsplash_QuVlLdpiwwA",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.4441547999158502,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124819Z-02a380a9"
+    },
+    {
+      "sample_id": "Unsplash_SOzQNzog0k8",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.5368174000177532,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124827Z-6443b394"
+    },
+    {
+      "sample_id": "Unsplash_SlzAPpWtHyQ",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.4773821998387575,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124832Z-451a8a84"
+    },
+    {
+      "sample_id": "Unsplash_Ty4f_NOFO60",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.4979261001572013,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124839Z-5ea15d71"
+    },
+    {
+      "sample_id": "Unsplash_U5g4-PQeeKM",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.00969529990106821,
+      "error": "ValueError: Piece 4: Expected one foreground component, found 4",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_aqS6bCynDv8",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.617056099930778,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T124950Z-ef4c36c9"
+    },
+    {
+      "sample_id": "Unsplash_bPTLG88PrPg",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.4633201998658478,
+      "error": "ValueError: Contour does not contain the four inferred body corners",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T124957Z-230960a9"
+    },
+    {
+      "sample_id": "Unsplash_gNsPVtvAxaQ",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.626197200035676,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T125050Z-5765c068"
+    },
+    {
+      "sample_id": "Unsplash_goT6ObVsiD8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 3.9993485999293625,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125101Z-04f615c2"
+    },
+    {
+      "sample_id": "Unsplash_grw2DRoqLAU",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.009323099860921502,
+      "error": "ValueError: Piece 1: Expected one foreground component, found 3",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_jvBKdfWU5WI",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 14,
+      "correct_directed_adjacencies": 38,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 5.650898100109771,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T125123Z-677a0e8f"
+    },
+    {
+      "sample_id": "Unsplash_kjERLXaHjXc",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.007982100127264857,
+      "error": "ValueError: Piece 1: Expected one foreground component, found 58",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_n2w_6qtYWyI",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.4824753999710083,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125158Z-ac27d890"
+    },
+    {
+      "sample_id": "Unsplash_rNEKUh8ds8Y",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.499929599929601,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125232Z-7794f137"
+    },
+    {
+      "sample_id": "Unsplash_rdxTb9pcS2Y",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.011437500128522515,
+      "error": "ValueError: Piece 4: Expected one foreground component, found 3",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_sVvDP9p4KV0",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.5383588001132011,
+      "error": "ValueError: Contour does not contain the four inferred body corners",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125245Z-f2deab92"
+    },
+    {
+      "sample_id": "Unsplash_vdK0mk_-omM",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.602405099896714,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125313Z-63a66599"
+    },
+    {
+      "sample_id": "Unsplash_xCpB1A5vrFk",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.527722500031814,
+      "error": "ValueError: Contour does not contain the four inferred body corners",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125326Z-14d42a51"
+    },
+    {
+      "sample_id": "Unsplash_xwTgctQbCtA",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.45929369982332,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125335Z-0c2f24a5"
+    },
+    {
+      "sample_id": "Unsplash_yq4bwpdWB70",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 1.545735500054434,
+      "error": "ValueError: Contour does not contain the four inferred body corners",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125342Z-4b1d45ed"
+    }
+  ]
+}

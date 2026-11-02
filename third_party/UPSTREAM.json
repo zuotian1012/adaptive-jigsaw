@@ -1,0 +1,25 @@
+{
+  "name": "Zolver",
+  "source_url": "https://github.com/Kawaboongawa/Zolver.git",
+  "local_origin": "https://gitee.com/zuotian1012/Zolver.git",
+  "management": "git submodule",
+  "path": "third_party/Zolver",
+  "commit": "c1bfa2f3a2cf75a38a1fbc7480d41d518884e658",
+  "license": "MIT",
+  "license_file": "third_party/Zolver/LICENSE",
+  "verified_date": "2026-10-30",
+  "verification": "Pinned commit verified against original GitHub HEAD on 2026-10-30; local origin retained. Working tree now contains the recorded optional fixed-orientation patch.",
+  "patches": [
+    {
+      "path": "third_party/patches/fixed-orientation.patch",
+      "sha256": "2251b49a543304e03fc3922d5c964631e4b21affa3fcb34bd5f58fc0f1f490ae",
+      "mode": "optional allow_rotation=False; default original behavior retained",
+      "changed_files": [
+        "Puzzle/Puzzle.py",
+        "Puzzle/Mover.py"
+      ],
+      "changes_algorithm_behavior": true
+    }
+  ],
+  "clean_recursive_clone_verified": false
+}

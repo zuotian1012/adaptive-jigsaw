@@ -8,8 +8,8 @@ data:
   split_file: null
 solver:
   name: zolver
-  source_dir: third_party/zolver
-  upstream_commit: null
+  source_dir: third_party/Zolver
+  upstream_commit: c1bfa2f3a2cf75a38a1fbc7480d41d518884e658
 matching:
   mode: adaptive
 model:

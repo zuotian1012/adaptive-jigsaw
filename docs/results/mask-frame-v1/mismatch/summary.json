@@ -1,0 +1,457 @@
+{
+  "population": {
+    "4": {
+      "categories": {
+        "exact": 450,
+        "geometry_failed": 8,
+        "extraction_failed": 20,
+        "legal_wrong": 11,
+        "invalid_output": 3,
+        "preprocess_failed": 8
+      },
+      "geometry_all_placements_logged": 8,
+      "geometry_with_duplicate_coordinates": 8,
+      "geometry_duplicate_placement_events": 8,
+      "geometry_duplicate_events_using_fallback": 8,
+      "first_wrong_phase": {
+        "border": 14
+      },
+      "first_wrong_using_fallback": 0,
+      "edge_type_audited_samples": 472,
+      "samples_with_boundary_type_mismatch": 4,
+      "samples_with_incompatible_true_neighbors": 0
+    },
+    "8": {
+      "categories": {
+        "invalid_output": 41,
+        "extraction_failed": 34,
+        "geometry_failed": 123,
+        "exact": 268,
+        "legal_wrong": 22,
+        "preprocess_failed": 12
+      },
+      "geometry_all_placements_logged": 123,
+      "geometry_with_duplicate_coordinates": 123,
+      "geometry_duplicate_placement_events": 233,
+      "geometry_duplicate_events_using_fallback": 233,
+      "first_wrong_phase": {
+        "border": 57,
+        "middle": 6
+      },
+      "first_wrong_using_fallback": 0,
+      "edge_type_audited_samples": 454,
+      "samples_with_boundary_type_mismatch": 0,
+      "samples_with_incompatible_true_neighbors": 0
+    },
+    "16": {
+      "categories": {
+        "geometry_failed": 227,
+        "invalid_output": 111,
+        "legal_wrong": 6,
+        "extraction_failed": 42,
+        "exact": 90,
+        "preprocess_failed": 23,
+        "timeout": 1
+      },
+      "geometry_all_placements_logged": 227,
+      "geometry_with_duplicate_coordinates": 227,
+      "geometry_duplicate_placement_events": 608,
+      "geometry_duplicate_events_using_fallback": 608,
+      "first_wrong_phase": {
+        "border": 113,
+        "middle": 4
+      },
+      "first_wrong_using_fallback": 0,
+      "edge_type_audited_samples": 435,
+      "samples_with_boundary_type_mismatch": 0,
+      "samples_with_incompatible_true_neighbors": 0
+    }
+  },
+  "probes": [
+    {
+      "spec": {
+        "grid": 4,
+        "category": "exact",
+        "sample_id": "DIV8K_1198",
+        "prepared_sample": "data/prepared/JigShape/478ccc8d094b227f/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T124341Z-be94de26",
+        "puzzle_id": "train/grid_4x4/DIV8K_1198",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 48,
+        "candidate_pairs": 304,
+        "strict_top1": 46,
+        "top1_including_ties": 46,
+        "top5_conservative": 48,
+        "color_strict_top1": 46,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 48,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 3,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/4x4-exact-DIV8K_1198/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 4,
+        "category": "legal_wrong",
+        "sample_id": "Unsplash_Og_MdHmMUjM",
+        "prepared_sample": "data/prepared/JigShape/1262def62441e128/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T124757Z-49253719",
+        "puzzle_id": "train/grid_4x4/Unsplash_Og_MdHmMUjM",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 48,
+        "candidate_pairs": 306,
+        "strict_top1": 21,
+        "top1_including_ties": 21,
+        "top5_conservative": 41,
+        "color_strict_top1": 21,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 48,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 7,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/4x4-legal_wrong-Unsplash_Og_MdHmMUjM/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 4,
+        "category": "invalid_output",
+        "sample_id": "Unsplash_IyclqtcaHiU",
+        "prepared_sample": "data/prepared/JigShape/883ef4b9cf2104b8/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T124700Z-c579e9f4",
+        "puzzle_id": "train/grid_4x4/Unsplash_IyclqtcaHiU",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 48,
+        "candidate_pairs": 274,
+        "strict_top1": 13,
+        "top1_including_ties": 13,
+        "top5_conservative": 44,
+        "color_strict_top1": 13,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 48,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 6,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/4x4-invalid_output-Unsplash_IyclqtcaHiU/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 4,
+        "category": "geometry_failed",
+        "sample_id": "Unsplash_1F8dQPHe6OI",
+        "prepared_sample": "data/prepared/JigShape/bddca1846bfb5f23/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T124418Z-c1c57fa8",
+        "puzzle_id": "train/grid_4x4/Unsplash_1F8dQPHe6OI",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 48,
+        "candidate_pairs": 322,
+        "strict_top1": 40,
+        "top1_including_ties": 40,
+        "top5_conservative": 45,
+        "color_strict_top1": 40,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 48,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 7,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/4x4-geometry_failed-Unsplash_1F8dQPHe6OI/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 8,
+        "category": "exact",
+        "sample_id": "Unsplash_Mfnt00bqUFg",
+        "prepared_sample": "data/prepared/JigShape/e45c2ccccb97d8b6/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T132309Z-78d128c4",
+        "puzzle_id": "train/grid_8x8/Unsplash_Mfnt00bqUFg",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 3542,
+        "strict_top1": 99,
+        "top1_including_ties": 99,
+        "top5_conservative": 121,
+        "color_strict_top1": 99,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 224,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 15,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/8x8-exact-Unsplash_Mfnt00bqUFg/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 8,
+        "category": "legal_wrong",
+        "sample_id": "DIV8K_0506",
+        "prepared_sample": "data/prepared/JigShape/685b246c822f6c21/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T125811Z-2b8cb095",
+        "puzzle_id": "train/grid_8x8/DIV8K_0506",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 3637,
+        "strict_top1": 114,
+        "top1_including_ties": 114,
+        "top5_conservative": 127,
+        "color_strict_top1": 114,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 224,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 13,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/8x8-legal_wrong-DIV8K_0506/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 8,
+        "category": "invalid_output",
+        "sample_id": "Unsplash_Xh4yVFNT5iw",
+        "prepared_sample": "data/prepared/JigShape/1a7eab57fa17405d/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T133242Z-36cd6701",
+        "puzzle_id": "train/grid_8x8/Unsplash_Xh4yVFNT5iw",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 3537,
+        "strict_top1": 98,
+        "top1_including_ties": 98,
+        "top5_conservative": 118,
+        "color_strict_top1": 98,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 224,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 16,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/8x8-invalid_output-Unsplash_Xh4yVFNT5iw/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 8,
+        "category": "geometry_failed",
+        "sample_id": "Unsplash_gNsPVtvAxaQ",
+        "prepared_sample": "data/prepared/JigShape/74392443562e4c3f/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T134215Z-646b5ff6",
+        "puzzle_id": "train/grid_8x8/Unsplash_gNsPVtvAxaQ",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 3571,
+        "strict_top1": 99,
+        "top1_including_ties": 99,
+        "top5_conservative": 119,
+        "color_strict_top1": 99,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 224,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 22,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/8x8-geometry_failed-Unsplash_gNsPVtvAxaQ/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 16,
+        "category": "exact",
+        "sample_id": "Unsplash_4uRlYsiIDSY",
+        "prepared_sample": "data/prepared/JigShape/9aaf707e39e317b2/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T143426Z-8296593e",
+        "puzzle_id": "train/grid_16x16/Unsplash_4uRlYsiIDSY",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 15334,
+        "strict_top1": 103,
+        "top1_including_ties": 103,
+        "top5_conservative": 122,
+        "color_strict_top1": 103,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 960,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 12,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/16x16-exact-Unsplash_4uRlYsiIDSY/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 16,
+        "category": "legal_wrong",
+        "sample_id": "DIV2K_0288",
+        "prepared_sample": "data/prepared/JigShape/9b9c8f7b399b0723/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T125916Z-599c1200",
+        "puzzle_id": "train/grid_16x16/DIV2K_0288",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 15320,
+        "strict_top1": 120,
+        "top1_including_ties": 120,
+        "top5_conservative": 124,
+        "color_strict_top1": 120,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 960,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 22,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/16x16-legal_wrong-DIV2K_0288/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 16,
+        "category": "invalid_output",
+        "sample_id": "Unsplash_8xtJFOxGJhw",
+        "prepared_sample": "data/prepared/JigShape/3964f5005a672a08/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T150319Z-7f655bb7",
+        "puzzle_id": "train/grid_16x16/Unsplash_8xtJFOxGJhw",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 15306,
+        "strict_top1": 81,
+        "top1_including_ties": 81,
+        "top5_conservative": 93,
+        "color_strict_top1": 81,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 960,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 58,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/16x16-invalid_output-Unsplash_8xtJFOxGJhw/scores.json"
+    },
+    {
+      "spec": {
+        "grid": 16,
+        "category": "geometry_failed",
+        "sample_id": "Unsplash_mdd7mF1ZvSU",
+        "prepared_sample": "data/prepared/JigShape/5b8ac3262851793e/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T200259Z-40ba1078",
+        "puzzle_id": "train/grid_16x16/Unsplash_mdd7mF1ZvSU",
+        "query_limit": 128
+      },
+      "counts": {
+        "queries": 128,
+        "candidate_pairs": 15477,
+        "strict_top1": 105,
+        "top1_including_ties": 105,
+        "top5_conservative": 123,
+        "color_strict_top1": 105,
+        "true_rank_interval_changed_by_geometry": 0,
+        "top_choice_changed_by_geometry": 0
+      },
+      "available_queries": 960,
+      "length_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "shape_multiplier_range": [
+        1.0,
+        1.0
+      ],
+      "worst_true_rank": 30,
+      "scores_path": "runs/mismatch-analysis-20261101/probes/16x16-geometry_failed-Unsplash_mdd7mF1ZvSU/scores.json"
+    }
+  ],
+  "scope": "Static pairwise rankings on outcome-stratified diagnostic samples; not live decision traces or population estimates."
+}

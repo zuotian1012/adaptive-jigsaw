@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "batch_id": "train-4x4-first8-v1",
+  "repo_id": "ShawnLi02/JigShape-Train",
+  "revision": "636aee0513ce75488f455555d1ad8f595c5c5044",
+  "license": "CC-BY-4.0 (repository declaration; retain source attribution)",
+  "selection": "First eight lexicographically sorted IDs in pinned official train split; frozen before new runs; includes earlier development sample DIV2K_0001.",
+  "split_index_sha256": "da5f493ced151aba6d056fe489f3eaf2d3627ae08027a85a582a99c853387d33",
+  "split": "train",
+  "grid_size": 4,
+  "sample_ids": [
+    "DIV2K_0001",
+    "DIV2K_0002",
+    "DIV2K_0003",
+    "DIV2K_0004",
+    "DIV2K_0005",
+    "DIV2K_0006",
+    "DIV2K_0007",
+    "DIV2K_0008"
+  ],
+  "solver": {
+    "no_rotation": true,
+    "alignment": "mask-grid-v2",
+    "timeout_seconds": 60,
+    "edge_extraction": "mask-frame-v1",
+    "compact_pixels": true,
+    "extract_workers": 2
+  },
+  "files": [
+    {
+      "path": "train/grid_4x4/DIV2K_0001/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "7d7ba20664c2f437f41ca8659abcaf81380a2429"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0001/layout.png",
+      "size": 597902,
+      "sha256": "771f55a05ad95eb47ea8c1519470c30f923730ae0736e0beab41cdf986af33d5"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0001/source.png",
+      "size": 572398,
+      "sha256": "193a18895ddb9e8960d3c77034596a5e0f2536329da528c189dec458606c10af"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0002/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "f72a2660baa76a942c77031e689478e70e5d2440"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0002/layout.png",
+      "size": 515159,
+      "sha256": "57185782bfde5e028fd6097fb4cfa8c94057c29c9c4fa645756278e3100aed5b"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0002/source.png",
+      "size": 475760,
+      "sha256": "fca223711d07e3055f48b1cef42880e38c8521616cde6d844c9e7e264f3071e7"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0003/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "9be901ae9308746d9389b56e7c16d1d1de16cac8"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0003/layout.png",
+      "size": 591528,
+      "sha256": "9a3748aaafbb7c86d822afa396e756d0e63917b9e51f8ed57094819eea919e4a"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0003/source.png",
+      "size": 562844,
+      "sha256": "9eff516c227c2d652b6dba74201ca21490c686180b22af292e1e3c0d42a1379a"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0004/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "f2f89bb83f51ddda904cb464d9859db56f8b9385"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0004/layout.png",
+      "size": 323860,
+      "sha256": "e20b80f05b3ae69517e5aa1d1a1f82ee1b7c31dee89c5011c98c6a6a13388621"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0004/source.png",
+      "size": 284907,
+      "sha256": "1172dcd2f6587ea9864acce2d3a20fe30afe071b680feb8e0706e2ced17c7a40"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0005/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "fc3fc3bc67b2e9e609d7b5399a8ae33f4778410f"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0005/layout.png",
+      "size": 590775,
+      "sha256": "2b97a141a3212b491e6513df9133a7c49a6bf279c9ffd9bd12d89a1c10df1a8e"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0005/source.png",
+      "size": 564828,
+      "sha256": "0c959d8248f17ed4e1f395fd22eed6edaed7fba8952322aabc72241c1869178f"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0006/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "725fe124e3bc3860540052166b04822256758457"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0006/layout.png",
+      "size": 471109,
+      "sha256": "7a9e1180b878663a236e657fa3d4f02eedc472e402e7555d7d55a22b61b8b00c"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0006/source.png",
+      "size": 440696,
+      "sha256": "4266a7d597fc74143555216d65f5b94292a8de43adb9c87f8f0d6346299c6192"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0007/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "477e24a5b260dd70e7ba55cc3be7ec434d2436c2"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0007/layout.png",
+      "size": 602960,
+      "sha256": "cd667d8e81d1275af46443aa5da9f6770a0d4555bba4cfc4a3bdf050c24e913b"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0007/source.png",
+      "size": 568228,
+      "sha256": "d222ac330056fd8f719cae289a113e2660d64f4090461ed40bc25dbaf6fc1f2d"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0008/ground_truth.json",
+      "size": 2538,
+      "git_blob_sha1": "8c6c65a3a93624e6fdc1fea17af0278d8dc8bab3"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0008/layout.png",
+      "size": 545062,
+      "sha256": "29d23a1a86f6c867593a7f1ee75409d99321bd5e981375ad6f00165a087cda75"
+    },
+    {
+      "path": "train/grid_4x4/DIV2K_0008/source.png",
+      "size": 515579,
+      "sha256": "baf66c36e2d02d2776d111d31492775a09a1af4b1e43a6669b4af57512192513"
+    }
+  ],
+  "protocol": "train8-mask-frame-v1"
+}

@@ -1,0 +1,28 @@
+{
+  "sample_count": 500,
+  "statuses": {
+    "geometry_failed": 227,
+    "ok": 207,
+    "extraction_failed": 42,
+    "preprocess_failed": 23,
+    "timeout": 1
+  },
+  "completed": 207,
+  "valid_layouts": 96,
+  "exact_position_matches": 90,
+  "exact_position_rate": 0.18,
+  "correct_positions": 30558,
+  "expected_pieces": 128000,
+  "position_accuracy": 0.238734375,
+  "correct_directed_adjacencies": 140568,
+  "expected_directed_adjacencies": 480000,
+  "adjacency_recall": 0.29285,
+  "input_geometry_supported": 474,
+  "translation_audits_passed": 207,
+  "denominator_note": "All frozen samples, including preprocessing, geometry, solver failures and timeouts.",
+  "protocol": "large-train-mask-frame-v1",
+  "grid_size": 16,
+  "workers": 4,
+  "extraction_pool_workers": 2,
+  "scope": "Frozen random training subset; input pixel loss is not an exclusion criterion."
+}

@@ -1,0 +1,101 @@
+Last 100 lines; full log SHA256 is recorded in provenance.json.
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -8)
+<--- New match ---> pieces left:  42 extremum: (-22, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -7)
+<--- New match ---> pieces left:  41 extremum: (-22, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -6)
+<--- New match ---> pieces left:  40 extremum: (-22, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -5)
+<--- New match ---> pieces left:  39 extremum: (-22, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -4)
+<--- New match ---> pieces left:  38 extremum: (-22, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -3)
+<--- New match ---> pieces left:  37 extremum: (-22, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -2)
+<--- New match ---> pieces left:  36 extremum: (-22, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (12, -22)
+<--- New match ---> pieces left:  35 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (13, -22)
+<--- New match ---> pieces left:  34 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (14, -22)
+<--- New match ---> pieces left:  33 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (15, -22)
+<--- New match ---> pieces left:  32 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (16, -22)
+<--- New match ---> pieces left:  31 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (17, -22)
+<--- New match ---> pieces left:  30 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (18, -22)
+<--- New match ---> pieces left:  29 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -21)
+<--- New match ---> pieces left:  28 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -22)
+<--- New match ---> pieces left:  27 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -20)
+<--- New match ---> pieces left:  26 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -19)
+<--- New match ---> pieces left:  25 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -18)
+<--- New match ---> pieces left:  24 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -17)
+<--- New match ---> pieces left:  23 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -16)
+<--- New match ---> pieces left:  22 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -15)
+<--- New match ---> pieces left:  21 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -14)
+<--- New match ---> pieces left:  20 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+Fall back to a worst Strategy.FILL
+Fall back to a worst Strategy.FILL
+Placed: TypePiece.CENTER at (11, -13)
+<--- New match ---> pieces left:  19 extremum: (-23, 0, 14, 19) puzzle dimension: [(16, 16)]
+SUCCESS: The process with PID 14000 (child process of PID 27928) has been terminated.
+SUCCESS: The process with PID 27928 (child process of PID 5484) has been terminated.

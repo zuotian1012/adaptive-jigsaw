@@ -1,0 +1,3440 @@
+{
+  "samples": [
+    {
+      "sample_id": "DIV2K_0018",
+      "dataset": "DIV2K",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 84,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 20.35307370009832,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125411Z-f443e229"
+    },
+    {
+      "sample_id": "DIV2K_0034",
+      "dataset": "DIV2K",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 3.0607650000602007,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125411Z-4a3ec55b"
+    },
+    {
+      "sample_id": "DIV2K_0091",
+      "dataset": "DIV2K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.670810699928552,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125414Z-d923072c"
+    },
+    {
+      "sample_id": "DIV2K_0261",
+      "dataset": "DIV2K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 14.477152399951592,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125432Z-44199673"
+    },
+    {
+      "sample_id": "DIV2K_0339",
+      "dataset": "DIV2K",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.992436300031841,
+      "error": "ValueError: Contour does not contain the four inferred body corners",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125448Z-8c7a7cb8"
+    },
+    {
+      "sample_id": "DIV2K_0370",
+      "dataset": "DIV2K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.48101680004038,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125451Z-79d046d8"
+    },
+    {
+      "sample_id": "DIV2K_0423",
+      "dataset": "DIV2K",
+      "status": "ok",
+      "correct_positions": 37,
+      "correct_directed_adjacencies": 120,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 21.528191700112075,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125505Z-6fa756fb"
+    },
+    {
+      "sample_id": "DIV2K_0510",
+      "dataset": "DIV2K",
+      "status": "ok",
+      "correct_positions": 60,
+      "correct_directed_adjacencies": 204,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.11705300002359,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T125524Z-0a904135"
+    },
+    {
+      "sample_id": "DIV2K_0618",
+      "dataset": "DIV2K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.086394299985841,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125545Z-bc057033"
+    },
+    {
+      "sample_id": "DIV2K_0657",
+      "dataset": "DIV2K",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.74078829982318,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125602Z-ce1f2e07"
+    },
+    {
+      "sample_id": "DIV2K_0687",
+      "dataset": "DIV2K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.07122900011018,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125616Z-1b4fd4b9"
+    },
+    {
+      "sample_id": "DIV2K_0711",
+      "dataset": "DIV2K",
+      "status": "ok",
+      "correct_positions": 62,
+      "correct_directed_adjacencies": 214,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.87971720006317,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T125624Z-348953cf"
+    },
+    {
+      "sample_id": "DIV8K_0017",
+      "dataset": "DIV8K",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 7.601302600000054,
+      "error": "ValueError: Insufficient mask IoU for extracted object 0: 0.917381",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125647Z-d9c57f29"
+    },
+    {
+      "sample_id": "DIV8K_0128",
+      "dataset": "DIV8K",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.030649199848994613,
+      "error": "ValueError: Piece 1: Expected one foreground component, found 6",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "DIV8K_0177",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.908099099993706,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125720Z-59ccd8a1"
+    },
+    {
+      "sample_id": "DIV8K_0305",
+      "dataset": "DIV8K",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.09568479983136058,
+      "error": "ValueError: Piece 61: Expected one foreground component, found 3",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "DIV8K_0424",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.294001100119203,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125751Z-adca07b7"
+    },
+    {
+      "sample_id": "DIV8K_0432",
+      "dataset": "DIV8K",
+      "status": "ok",
+      "correct_positions": 42,
+      "correct_directed_adjacencies": 138,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.14543310017325,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125752Z-968e9593"
+    },
+    {
+      "sample_id": "DIV8K_0458",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.049358499934897,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125803Z-e961e7d0"
+    },
+    {
+      "sample_id": "DIV8K_0506",
+      "dataset": "DIV8K",
+      "status": "ok",
+      "correct_positions": 61,
+      "correct_directed_adjacencies": 212,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.942158699966967,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T125811Z-2b8cb095"
+    },
+    {
+      "sample_id": "DIV8K_0522",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.882325500017032,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125815Z-bb460c84"
+    },
+    {
+      "sample_id": "DIV8K_0561",
+      "dataset": "DIV8K",
+      "status": "ok",
+      "correct_positions": 38,
+      "correct_directed_adjacencies": 116,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.96958339982666,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125827Z-1cef60bf"
+    },
+    {
+      "sample_id": "DIV8K_0761",
+      "dataset": "DIV8K",
+      "status": "ok",
+      "correct_positions": 48,
+      "correct_directed_adjacencies": 152,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.480548499850556,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125846Z-73d12bed"
+    },
+    {
+      "sample_id": "DIV8K_1087",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 13.300520000047982,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125929Z-509453aa"
+    },
+    {
+      "sample_id": "DIV8K_1133",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 13.491390299983323,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T125942Z-c19cb6fc"
+    },
+    {
+      "sample_id": "DIV8K_1240",
+      "dataset": "DIV8K",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.7814448999706656,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130008Z-11b62405"
+    },
+    {
+      "sample_id": "DIV8K_1489",
+      "dataset": "DIV8K",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.241111299954355,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130108Z-eba8e5e4"
+    },
+    {
+      "sample_id": "Unsplash_-9XaVmKS82w",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.167525300057605,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130113Z-490eeccb"
+    },
+    {
+      "sample_id": "Unsplash_-MCE3RoQz3U",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.764856199966744,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130125Z-797077cc"
+    },
+    {
+      "sample_id": "Unsplash_-uzgaA9LfNw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.818907500011846,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130158Z-3b12da63"
+    },
+    {
+      "sample_id": "Unsplash_03TcFSGzKyA",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.93526229984127,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130215Z-73121c68"
+    },
+    {
+      "sample_id": "Unsplash_0UXP93NNS1s",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.883551300037652,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130229Z-7925829e"
+    },
+    {
+      "sample_id": "Unsplash_0nQyVZdt0nw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.004084300016984,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130246Z-e8e5a586"
+    },
+    {
+      "sample_id": "Unsplash_1F8dQPHe6OI",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 62,
+      "correct_directed_adjacencies": 210,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.249043100047857,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T130335Z-66259ac2"
+    },
+    {
+      "sample_id": "Unsplash_1J_vfRmiOhE",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.30100560002029,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130337Z-a0e9b1c8"
+    },
+    {
+      "sample_id": "Unsplash_1RYs4998eQg",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.455281999893486,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130349Z-9c95f2c9"
+    },
+    {
+      "sample_id": "Unsplash_1dkEAFPtdgM",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 45,
+      "correct_directed_adjacencies": 136,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.522827100008726,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130355Z-b2729746"
+    },
+    {
+      "sample_id": "Unsplash_1rzZXCr0vFI",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.9027122000698,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130401Z-10c379eb"
+    },
+    {
+      "sample_id": "Unsplash_1vNkzc0nPKY",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.797812899807468,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130404Z-ba890d6d"
+    },
+    {
+      "sample_id": "Unsplash_1z0Ufd3N8ag",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 13.147159499814734,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130407Z-bfd64ac2"
+    },
+    {
+      "sample_id": "Unsplash_2HiLj9GGK4s",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 13.710082199890167,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130420Z-ddcaf352"
+    },
+    {
+      "sample_id": "Unsplash_2U-2DOIG-8c",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.756325799971819,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130435Z-32c4bf9a"
+    },
+    {
+      "sample_id": "Unsplash_3-EU6sTKF_k",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 52,
+      "correct_directed_adjacencies": 178,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.385878900066018,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130508Z-9a1d2b7f"
+    },
+    {
+      "sample_id": "Unsplash_30gyIWoLz3o",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.24114799988456,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130514Z-e80bcb5a"
+    },
+    {
+      "sample_id": "Unsplash_3MJ4rvfmu1k",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 140,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.030093299923465,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130547Z-b68c9eb4"
+    },
+    {
+      "sample_id": "Unsplash_3bsVcAbqS7Q",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.20242889993824,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130605Z-13efbd11"
+    },
+    {
+      "sample_id": "Unsplash_40-GOluPlWA",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.140764700016007,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130617Z-b9b59360"
+    },
+    {
+      "sample_id": "Unsplash_4Lh-4xE5_Js",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 20,
+      "correct_directed_adjacencies": 62,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.835593200055882,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130624Z-431dae10"
+    },
+    {
+      "sample_id": "Unsplash_4i6Fsw5kl5M",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.76546990009956,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130648Z-37e907a3"
+    },
+    {
+      "sample_id": "Unsplash_589yu3MR9F8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.061830600025132,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130721Z-f6dced4a"
+    },
+    {
+      "sample_id": "Unsplash_6jjp0X26Mxw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.098594899987802,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130810Z-fe905a5b"
+    },
+    {
+      "sample_id": "Unsplash_7-oM8eFUkFQ",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.178946200059727,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130814Z-1ddbbfe6"
+    },
+    {
+      "sample_id": "Unsplash_7BDP97v-tT8",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 43,
+      "correct_directed_adjacencies": 130,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.411789199803025,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130827Z-f74a8afd"
+    },
+    {
+      "sample_id": "Unsplash_7mnuaPl6Jug",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.992148199817166,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130906Z-4e1c6a39"
+    },
+    {
+      "sample_id": "Unsplash_84YI_5TWAiU",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.036522299982607365,
+      "error": "ValueError: Piece 4: Expected one foreground component, found 46",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_87111nn8z_w",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.788544099777937,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T130940Z-016f620b"
+    },
+    {
+      "sample_id": "Unsplash_8p8Eyo-O28w",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.567490899935365,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131021Z-2efbfc3e"
+    },
+    {
+      "sample_id": "Unsplash_8pc5B4rnw_I",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.097818200010806,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131032Z-fe7a0268"
+    },
+    {
+      "sample_id": "Unsplash_8xtJFOxGJhw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.111900600139052,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131034Z-9dd2c29a"
+    },
+    {
+      "sample_id": "Unsplash_8yMMPaZ_e28",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.7960091999266297,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131044Z-e3ab832f"
+    },
+    {
+      "sample_id": "Unsplash_91QHQ3GGh9I",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 20,
+      "correct_directed_adjacencies": 68,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.916021700017154,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131047Z-680c973e"
+    },
+    {
+      "sample_id": "Unsplash_9cyXgoHqMiw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.039400900015607,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131123Z-1e88b4e1"
+    },
+    {
+      "sample_id": "Unsplash_9gAkkE6eg6U",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.08878230000846,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131125Z-6138485b"
+    },
+    {
+      "sample_id": "Unsplash_A8COQ5JpH54",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.126388600096107,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131154Z-49018627"
+    },
+    {
+      "sample_id": "Unsplash_AAfpTcj7wt4",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.067765300162137,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131156Z-f432b571"
+    },
+    {
+      "sample_id": "Unsplash_AhR295PkWCc",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.01833749981597,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131206Z-6a13339b"
+    },
+    {
+      "sample_id": "Unsplash_BH-ue5pZeUI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.145640300121158,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131237Z-882fecfc"
+    },
+    {
+      "sample_id": "Unsplash_BIS1BCDl1dY",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 40,
+      "correct_directed_adjacencies": 128,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.002214999869466,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131245Z-8e246b39"
+    },
+    {
+      "sample_id": "Unsplash_BSQHIhekyaI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.858206499833614,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131249Z-2dfec15f"
+    },
+    {
+      "sample_id": "Unsplash_BcMKWC1YmoM",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.09288079990074,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131301Z-dffb5f28"
+    },
+    {
+      "sample_id": "Unsplash_BnoPHOgbf9M",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 3,
+      "correct_directed_adjacencies": 30,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.414480699924752,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131313Z-a39a0d1f"
+    },
+    {
+      "sample_id": "Unsplash_CJbjLRV3Le0",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.02908560005016625,
+      "error": "ValueError: Piece 1: Expected one foreground component, found 3",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_CQfBQ3mzqu0",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.257025300059468,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131351Z-c000c405"
+    },
+    {
+      "sample_id": "Unsplash_Cet10CGsZbI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.833855499979109,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131402Z-3c8ecffa"
+    },
+    {
+      "sample_id": "Unsplash_DPv3c-eS8-I",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 60,
+      "correct_directed_adjacencies": 204,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.8570598999504,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T131454Z-f2b4f553"
+    },
+    {
+      "sample_id": "Unsplash_DbTK5qgxo9U",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 38,
+      "correct_directed_adjacencies": 114,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.805571399861947,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131502Z-92928508"
+    },
+    {
+      "sample_id": "Unsplash_DuObvMLmc8M",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.059980700025335,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131533Z-7fea6209"
+    },
+    {
+      "sample_id": "Unsplash_EGcfyDiUv58",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.846788899973035,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131545Z-a3ea64c2"
+    },
+    {
+      "sample_id": "Unsplash_EWpsHYyDL34",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 49,
+      "correct_directed_adjacencies": 158,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.7547069999855,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131557Z-177f321f"
+    },
+    {
+      "sample_id": "Unsplash_EXytQoc6MPw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.982618999900296,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131559Z-d5ef6640"
+    },
+    {
+      "sample_id": "Unsplash_Eh9XI5v5ws0",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.7336318001616746,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131630Z-03f33c9a"
+    },
+    {
+      "sample_id": "Unsplash_F1rES0sVuIw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.301586300134659,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131635Z-45ab3913"
+    },
+    {
+      "sample_id": "Unsplash_FL_pywMch1k",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.339893899857998,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131647Z-61733100"
+    },
+    {
+      "sample_id": "Unsplash_GfxPQhdwPrc",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.112032799981534,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131756Z-faab4ae4"
+    },
+    {
+      "sample_id": "Unsplash_H4omQL75e6k",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 8.03670629998669,
+      "error": "ValueError: Insufficient mask IoU for extracted object 4: 0.928571",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131827Z-ac218a0a"
+    },
+    {
+      "sample_id": "Unsplash_HVGn7_dMNX0",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 1,
+      "correct_directed_adjacencies": 150,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.528623800026253,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131827Z-d2033f73"
+    },
+    {
+      "sample_id": "Unsplash_Ho2s540bWiI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.906283300137147,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131846Z-6724f934"
+    },
+    {
+      "sample_id": "Unsplash_HzNNbeGmJko",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.22802949999459,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131853Z-90d3d2f8"
+    },
+    {
+      "sample_id": "Unsplash_I1vgh8AJr94",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.029738500015810132,
+      "error": "ValueError: Piece 0: Expected one foreground component, found 2",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_IHHzPeeXJF0",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.387618700042367,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131858Z-8cc15045"
+    },
+    {
+      "sample_id": "Unsplash_IyclqtcaHiU",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 17,
+      "correct_directed_adjacencies": 50,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.67004520003684,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131925Z-061e0614"
+    },
+    {
+      "sample_id": "Unsplash_JEIzmszejPo",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 76,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.365495800040662,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T131930Z-e221b26f"
+    },
+    {
+      "sample_id": "Unsplash_JVd2FchPjCg",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 61,
+      "correct_directed_adjacencies": 206,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.18777749990113,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T131944Z-5c4866c2"
+    },
+    {
+      "sample_id": "Unsplash_Ji8-hGno4rA",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.599851199891418,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132004Z-11e5047b"
+    },
+    {
+      "sample_id": "Unsplash_JuKXByQwe2I",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.248243100009859,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132006Z-9d49e2b3"
+    },
+    {
+      "sample_id": "Unsplash_K0A34ok-1GU",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.03657900006510317,
+      "error": "ValueError: Piece 1: Expected one foreground component, found 2",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_K7bDea4O630",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 58,
+      "correct_directed_adjacencies": 198,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.877072000177577,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T132019Z-11b4bbd3"
+    },
+    {
+      "sample_id": "Unsplash_KL51xLeIWz4",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.875427700113505,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132037Z-2878d5d7"
+    },
+    {
+      "sample_id": "Unsplash_K_BHBCPIqZQ",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.676873599877581,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132049Z-ee8d1d37"
+    },
+    {
+      "sample_id": "Unsplash_KaXMBK6l9HE",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 15,
+      "correct_directed_adjacencies": 64,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.67145529994741,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132052Z-b46451a6"
+    },
+    {
+      "sample_id": "Unsplash_LN8t4ZAGZFQ",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.344534300034866,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132130Z-0a387023"
+    },
+    {
+      "sample_id": "Unsplash_LT65hL9fcP4",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.379018099978566,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132142Z-0d5cd9fd"
+    },
+    {
+      "sample_id": "Unsplash_LeiiI8mBXmE",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 62,
+      "correct_directed_adjacencies": 214,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.713982400018722,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T132154Z-2ed6c621"
+    },
+    {
+      "sample_id": "Unsplash_Lm-gHYlX3JE",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 38,
+      "correct_directed_adjacencies": 114,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.34263400011696,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132202Z-006290ce"
+    },
+    {
+      "sample_id": "Unsplash_LziO0mzXwQo",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.7486437999177724,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132213Z-8dfd0aff"
+    },
+    {
+      "sample_id": "Unsplash_M29J4z0v0Dg",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.8144235000945628,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132216Z-22575fcf"
+    },
+    {
+      "sample_id": "Unsplash_MHBJeSSQfx8",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 32,
+      "correct_directed_adjacencies": 114,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.51090220012702,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132221Z-276b2932"
+    },
+    {
+      "sample_id": "Unsplash_MOXG50At3qg",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.981563500128686,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132257Z-5d191169"
+    },
+    {
+      "sample_id": "Unsplash_Mw-VdasLXxI",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 25,
+      "correct_directed_adjacencies": 68,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.552819800097495,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132318Z-c1b6e6df"
+    },
+    {
+      "sample_id": "Unsplash_N5hP0vbZO1g",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 3,
+      "correct_directed_adjacencies": 70,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.102402900112793,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132328Z-12f74641"
+    },
+    {
+      "sample_id": "Unsplash_N7ZCDMj4N5g",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.294278700137511,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132338Z-362d0424"
+    },
+    {
+      "sample_id": "Unsplash_NX1FE9GFUhg",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.920792799908668,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132410Z-c04b8041"
+    },
+    {
+      "sample_id": "Unsplash_ON9lRyjBBp4",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.320099300006405,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132426Z-bc0d335a"
+    },
+    {
+      "sample_id": "Unsplash_OOgSrGCp4YI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.96873479988426,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132438Z-b586c4dc"
+    },
+    {
+      "sample_id": "Unsplash_Og_MdHmMUjM",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.035341399954632,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132451Z-eeaa0274"
+    },
+    {
+      "sample_id": "Unsplash_PCFpVF2cT58",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.03806750010699034,
+      "error": "ValueError: Piece 3: Expected one foreground component, found 102",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_PDrbgSNIDt4",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.032495100051165,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132522Z-a6a1df2b"
+    },
+    {
+      "sample_id": "Unsplash_PV8dauzbvtA",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 74,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.691296699922532,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132553Z-c1982d7f"
+    },
+    {
+      "sample_id": "Unsplash_PiMbYtSdoyc",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 16,
+      "correct_directed_adjacencies": 70,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.62030759989284,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132615Z-68542ad2"
+    },
+    {
+      "sample_id": "Unsplash_Q2R-6QhSJAE",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.960512900026515,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132630Z-6a54f1f8"
+    },
+    {
+      "sample_id": "Unsplash_QbUPNes7IlI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.785929500125349,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132653Z-54063ece"
+    },
+    {
+      "sample_id": "Unsplash_QuVlLdpiwwA",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.684124499792233,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132706Z-8a9eb4b6"
+    },
+    {
+      "sample_id": "Unsplash_RI_w4lD6b10",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.552721800049767,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132727Z-d072c866"
+    },
+    {
+      "sample_id": "Unsplash_RNIkSB3E8II",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 80,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.640298899961635,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132732Z-1ffd9f93"
+    },
+    {
+      "sample_id": "Unsplash_RTDb00SNeKA",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 52,
+      "correct_directed_adjacencies": 172,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.44540759990923,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T132740Z-13186a82"
+    },
+    {
+      "sample_id": "Unsplash_SOzQNzog0k8",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.629186499863863,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132811Z-5c5fffab"
+    },
+    {
+      "sample_id": "Unsplash_SlzAPpWtHyQ",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.865514200180769,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132832Z-ba7c60bc"
+    },
+    {
+      "sample_id": "Unsplash_T9s79_FQ6ow",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.42988030007109,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132856Z-5cdf6f48"
+    },
+    {
+      "sample_id": "Unsplash_Ty4f_NOFO60",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 3.020950800040737,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132914Z-3ff9013d"
+    },
+    {
+      "sample_id": "Unsplash_U1e-3W_Mam0",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.096252599963918,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T132917Z-c798513e"
+    },
+    {
+      "sample_id": "Unsplash_U5g4-PQeeKM",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.02691609994508326,
+      "error": "ValueError: Piece 0: Expected one foreground component, found 14",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_VMdxiJ5asWo",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.000579899875447,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133006Z-4a57171c"
+    },
+    {
+      "sample_id": "Unsplash_VVd-2Ch7x_g",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 49,
+      "correct_directed_adjacencies": 162,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.606117599876598,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133018Z-586feda9"
+    },
+    {
+      "sample_id": "Unsplash_Vff7BrcptNU",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.848890299908817,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133037Z-a35f9032"
+    },
+    {
+      "sample_id": "Unsplash_VoU0wFIACAU",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.903051899978891,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133043Z-cfbe6c76"
+    },
+    {
+      "sample_id": "Unsplash_VtgfgFk4vhY",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.81774410000071,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133055Z-689e2dc7"
+    },
+    {
+      "sample_id": "Unsplash_Wh8geAzoATc",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.570777900051326,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133126Z-f4318e03"
+    },
+    {
+      "sample_id": "Unsplash_X8E6NBxFhpA",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.625080399913713,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133158Z-4898c8d8"
+    },
+    {
+      "sample_id": "Unsplash_Xh4yVFNT5iw",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 38,
+      "correct_directed_adjacencies": 128,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.11179370013997,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133242Z-36cd6701"
+    },
+    {
+      "sample_id": "Unsplash_Xs7q9fUNbE4",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.106266700197011,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133248Z-dafa077c"
+    },
+    {
+      "sample_id": "Unsplash_XyImuaRyj9o",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 13.248629800044,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133301Z-92fd05e0"
+    },
+    {
+      "sample_id": "Unsplash_Z2gMxgOz3i8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.00615040003322,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133321Z-47d6784f"
+    },
+    {
+      "sample_id": "Unsplash_ZUhPvOw9S34",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.25580729986541,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133333Z-bf95c8a9"
+    },
+    {
+      "sample_id": "Unsplash_ZsBVnBjIo2I",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.353133899858221,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133424Z-e048cc84"
+    },
+    {
+      "sample_id": "Unsplash_Zss4gzMP3hA",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.218826500000432,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133431Z-d8e312af"
+    },
+    {
+      "sample_id": "Unsplash__2QGPTS1j3k",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.935868199914694,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133436Z-0f87a874"
+    },
+    {
+      "sample_id": "Unsplash__Bi4xq6q0SQ",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.826523400144652,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133448Z-6e3a59b5"
+    },
+    {
+      "sample_id": "Unsplash__Ulq_wrCLRQ",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.449309399817139,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133501Z-328a1e2d"
+    },
+    {
+      "sample_id": "Unsplash__lvNIX4-KIE",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.001595000037923,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133533Z-1a74cde1"
+    },
+    {
+      "sample_id": "Unsplash_a-53lXH3huw",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 39,
+      "correct_directed_adjacencies": 134,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.675348500022665,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133537Z-db56323b"
+    },
+    {
+      "sample_id": "Unsplash_aFVlCrGEDfE",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 60,
+      "correct_directed_adjacencies": 208,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.582311100093648,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T133545Z-52b88ca6"
+    },
+    {
+      "sample_id": "Unsplash_aIeukKl3raU",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 138,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.160126199945807,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133556Z-e8143c11"
+    },
+    {
+      "sample_id": "Unsplash_aYCNRZX-1uc",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.7764304999727756,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133603Z-340ab43a"
+    },
+    {
+      "sample_id": "Unsplash_aqS6bCynDv8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.272555500036106,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133606Z-2eeab512"
+    },
+    {
+      "sample_id": "Unsplash_atrYvPAt4eA",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.301800699904561,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133615Z-0053d80e"
+    },
+    {
+      "sample_id": "Unsplash_bPTLG88PrPg",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.9339713000226766,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133647Z-b8510619"
+    },
+    {
+      "sample_id": "Unsplash_bboaGO5h5jI",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 34,
+      "correct_directed_adjacencies": 102,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.905435600085184,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133656Z-8b1d4bcb"
+    },
+    {
+      "sample_id": "Unsplash_ch7gjhW-ivU",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 62,
+      "correct_directed_adjacencies": 210,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.106661499943584,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T133807Z-787c311d"
+    },
+    {
+      "sample_id": "Unsplash_d3jPsWVlYr4",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 62,
+      "correct_directed_adjacencies": 212,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.18132369988598,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T133814Z-23dae693"
+    },
+    {
+      "sample_id": "Unsplash_e85qV3NjrUw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.438517899950966,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133930Z-73500d7b"
+    },
+    {
+      "sample_id": "Unsplash_eFQgJT6KlmU",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.26704499986954,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133941Z-bd88eea6"
+    },
+    {
+      "sample_id": "Unsplash_eG1Kvq1ZF1o",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.9217127999290824,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T133942Z-3e9ff5d5"
+    },
+    {
+      "sample_id": "Unsplash_eSELz5TTv-c",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 58,
+      "correct_directed_adjacencies": 206,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.88363520009443,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T133953Z-0acbafb1"
+    },
+    {
+      "sample_id": "Unsplash_elayN_YscVg",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.27558539994061,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134012Z-b5907b18"
+    },
+    {
+      "sample_id": "Unsplash_eqbLoTqQKZs",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.885158600052819,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134023Z-07ec7861"
+    },
+    {
+      "sample_id": "Unsplash_ev8bOkVvC4I",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 126,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.66959710000083,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134025Z-dedbddcd"
+    },
+    {
+      "sample_id": "Unsplash_f0oe9P9Yixs",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 61,
+      "correct_directed_adjacencies": 212,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.515566600020975,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T134043Z-855ec6a6"
+    },
+    {
+      "sample_id": "Unsplash_fPSQ1KL3wnw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.981597000034526,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134053Z-84b054d3"
+    },
+    {
+      "sample_id": "Unsplash_fUX49GpZ8fI",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.040626399917528,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134102Z-8b1baf09"
+    },
+    {
+      "sample_id": "Unsplash_gFnF0uZuhok",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 13.094210300128907,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134202Z-bdf06da3"
+    },
+    {
+      "sample_id": "Unsplash_gNsPVtvAxaQ",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.418830400099978,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134215Z-646b5ff6"
+    },
+    {
+      "sample_id": "Unsplash_gULJzSnDuZU",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.370484599843621,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134228Z-592b2e0d"
+    },
+    {
+      "sample_id": "Unsplash_gZltlzPun9c",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.531227699946612,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134240Z-0f96cbb2"
+    },
+    {
+      "sample_id": "Unsplash_ge04Fy2bEC8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.189533500000834,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134251Z-dae496ac"
+    },
+    {
+      "sample_id": "Unsplash_gm8VX_av4yM",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 1,
+      "correct_directed_adjacencies": 144,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.021419199882075,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134253Z-11932ed2"
+    },
+    {
+      "sample_id": "Unsplash_goT6ObVsiD8",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 33,
+      "correct_directed_adjacencies": 100,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.36296349996701,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134303Z-0cc18c29"
+    },
+    {
+      "sample_id": "Unsplash_grw2DRoqLAU",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.02975500002503395,
+      "error": "ValueError: Piece 0: Expected one foreground component, found 7",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_gvEDvSXQhRw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.353959399973974,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134312Z-a1a2d695"
+    },
+    {
+      "sample_id": "Unsplash_hKNuPLIJP08",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.8043190001044422,
+      "error": "ValueError: Contour does not contain the four inferred body corners",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134322Z-60be6199"
+    },
+    {
+      "sample_id": "Unsplash_haaz_m3ieTw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.888828299939632,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134325Z-134d092c"
+    },
+    {
+      "sample_id": "Unsplash_iTWW0evCuec",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 60,
+      "correct_directed_adjacencies": 210,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.931006600148976,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T134421Z-988251a6"
+    },
+    {
+      "sample_id": "Unsplash_j4ocWYAP_cs",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 7.619935200084001,
+      "error": "ValueError: Insufficient mask IoU for extracted object 0: 0.847170",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134439Z-13dd6602"
+    },
+    {
+      "sample_id": "Unsplash_j8k4szOyltE",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 158,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.262549499981105,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134447Z-2f10f609"
+    },
+    {
+      "sample_id": "Unsplash_j8t1YYHochk",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 48,
+      "correct_directed_adjacencies": 190,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.15789690008387,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T134453Z-a03adb18"
+    },
+    {
+      "sample_id": "Unsplash_jQ4KKtB9_n4",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 60,
+      "correct_directed_adjacencies": 208,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.617441900074482,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T134512Z-7897e307"
+    },
+    {
+      "sample_id": "Unsplash_kJEZa_ec2VU",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 11.872642799979076,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134531Z-5ddefed3"
+    },
+    {
+      "sample_id": "Unsplash_kMqdxYqArA4",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.357862900011241,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134543Z-2a1f093d"
+    },
+    {
+      "sample_id": "Unsplash_kRdeE5W4jgM",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.867916899966076,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134544Z-b5544d7d"
+    },
+    {
+      "sample_id": "Unsplash_k_lajXwxVII",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.031674199970439,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134605Z-133cfb4b"
+    },
+    {
+      "sample_id": "Unsplash_kjERLXaHjXc",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.026984900003299117,
+      "error": "ValueError: Piece 0: Expected one foreground component, found 40",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_kkBXGVE9k-8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.256326199974865,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134614Z-6875d354"
+    },
+    {
+      "sample_id": "Unsplash_l8tstdkzKTU",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 30,
+      "correct_directed_adjacencies": 116,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.49149370007217,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134617Z-78ef46c7"
+    },
+    {
+      "sample_id": "Unsplash_lpddCskeg4A",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.534925200045109,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134656Z-ca364afc"
+    },
+    {
+      "sample_id": "Unsplash_mAmq5brX5_U",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 22,
+      "correct_directed_adjacencies": 76,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.68854309991002,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134709Z-a81ea1ac"
+    },
+    {
+      "sample_id": "Unsplash_mebUICV3nbc",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.393430899828672,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134807Z-8531bf6e"
+    },
+    {
+      "sample_id": "Unsplash_mle1P_kq9mw",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.315989499911666,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134820Z-75d0462e"
+    },
+    {
+      "sample_id": "Unsplash_mmxboIeoryQ",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.7958577999379486,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134822Z-8d761cae"
+    },
+    {
+      "sample_id": "Unsplash_n2w_6qtYWyI",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.733620199840516,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134832Z-ffdd213a"
+    },
+    {
+      "sample_id": "Unsplash_n6Y39uB9y2k",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.180152999935672,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134835Z-840b4abd"
+    },
+    {
+      "sample_id": "Unsplash_nMko4N1-bxE",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.105473899981007,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134847Z-b73c2af9"
+    },
+    {
+      "sample_id": "Unsplash_niNbuXzc92A",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 60,
+      "correct_directed_adjacencies": 210,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.160595000023022,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T134859Z-234e0796"
+    },
+    {
+      "sample_id": "Unsplash_oTs8_h8exgY",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.02159500005655,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134941Z-3e3929e5"
+    },
+    {
+      "sample_id": "Unsplash_oXghXngfH2c",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.63625940005295,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134953Z-d11a1523"
+    },
+    {
+      "sample_id": "Unsplash_p1Llw1hjVwY",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.699206999968737,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T134957Z-d6edf0ca"
+    },
+    {
+      "sample_id": "Unsplash_pVjVSS6Tuxs",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.081452999962494,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135025Z-34435c23"
+    },
+    {
+      "sample_id": "Unsplash_pgMt1n8_CHE",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 57,
+      "correct_directed_adjacencies": 188,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.022162100067362,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135028Z-7e2dae9b"
+    },
+    {
+      "sample_id": "Unsplash_qfP1pMAYYhI",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 154,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.017916599987075,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135056Z-ae1923e5"
+    },
+    {
+      "sample_id": "Unsplash_r7SAdcwi8Vc",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.691204800037667,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135134Z-9ed71ccf"
+    },
+    {
+      "sample_id": "Unsplash_r8p2RnvQfCg",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.236643200041726,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135144Z-de012ebc"
+    },
+    {
+      "sample_id": "Unsplash_rD1_nrA5_1U",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.450060999952257,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135147Z-b314b03b"
+    },
+    {
+      "sample_id": "Unsplash_rNEKUh8ds8Y",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 3.145295600173995,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135157Z-604ff014"
+    },
+    {
+      "sample_id": "Unsplash_rdxTb9pcS2Y",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.05611400003544986,
+      "error": "ValueError: Piece 12: Expected one foreground component, found 2",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_rrTUq5ceumg",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 62,
+      "correct_directed_adjacencies": 210,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.36781259998679,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T135221Z-285c492c"
+    },
+    {
+      "sample_id": "Unsplash_sVvDP9p4KV0",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.9097821000032127,
+      "error": "ValueError: Contour does not contain the four inferred body corners",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135336Z-59d29710"
+    },
+    {
+      "sample_id": "Unsplash_saU6KBr3rZ8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.294542300049216,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135337Z-10ff6731"
+    },
+    {
+      "sample_id": "Unsplash_t1JFqYIaVJs",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.124133500037715,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135358Z-ff28b5aa"
+    },
+    {
+      "sample_id": "Unsplash_tEirXq_Kqbw",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 92,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 19.428124299971387,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135408Z-71e69704"
+    },
+    {
+      "sample_id": "Unsplash_tmKn9xNHY6I",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 24,
+      "correct_directed_adjacencies": 68,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 18.79784919996746,
+      "error": null,
+      "layout_error_kinds": [
+        "out_of_bounds"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135427Z-9670d12c"
+    },
+    {
+      "sample_id": "Unsplash_uKvPDQop-JA",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 56,
+      "correct_directed_adjacencies": 190,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 18.73653750005178,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T135507Z-8a177579"
+    },
+    {
+      "sample_id": "Unsplash_uuod6IM8Cs8",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.546467100037262,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135545Z-a3011234"
+    },
+    {
+      "sample_id": "Unsplash_vdK0mk_-omM",
+      "dataset": "Unsplash",
+      "status": "preprocess_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 0.05197890009731054,
+      "error": "ValueError: Piece 15: Expected one foreground component, found 2",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": null
+    },
+    {
+      "sample_id": "Unsplash_wDP-GEJTtOw",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 61,
+      "correct_directed_adjacencies": 206,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.315494999988005,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T135656Z-960c0226"
+    },
+    {
+      "sample_id": "Unsplash_wdB2bCiVo08",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.678407399915159,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135735Z-aa160c7f"
+    },
+    {
+      "sample_id": "Unsplash_xCpB1A5vrFk",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.5881322999484837,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135759Z-fbe58315"
+    },
+    {
+      "sample_id": "Unsplash_xpuaDrnYI98",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.108984400052577,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135825Z-acf7828a"
+    },
+    {
+      "sample_id": "Unsplash_xwTgctQbCtA",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.7547164000570774,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135839Z-917166fc"
+    },
+    {
+      "sample_id": "Unsplash_ycW4YxhrWHM",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 2.8999536000192165,
+      "error": "ValueError: A body side has both significant inward and outward excursions",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135915Z-c525a3a2"
+    },
+    {
+      "sample_id": "Unsplash_yq4bwpdWB70",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 3.12444410007447,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135918Z-fee3eee0"
+    },
+    {
+      "sample_id": "Unsplash_yr-97LOQ9fI",
+      "dataset": "Unsplash",
+      "status": "ok",
+      "correct_positions": 62,
+      "correct_directed_adjacencies": 208,
+      "exact_positions": false,
+      "valid_layout": true,
+      "sample_seconds": 19.55796160013415,
+      "error": null,
+      "layout_error_kinds": [],
+      "source_run": "baseline-mask-frame-v1-20261031T135921Z-a81f36d9"
+    },
+    {
+      "sample_id": "Unsplash_z2owxl2PmUk",
+      "dataset": "Unsplash",
+      "status": "extraction_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 3.161122800083831,
+      "error": "ValueError: Mask lacks a dominant axis-aligned body boundary",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135921Z-40cafb2a"
+    },
+    {
+      "sample_id": "Unsplash_z85gD0sTOQ0",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.417296099942178,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135924Z-614a585f"
+    },
+    {
+      "sample_id": "Unsplash_zWlMTSA3uvk",
+      "dataset": "Unsplash",
+      "status": "geometry_failed",
+      "correct_positions": 0,
+      "correct_directed_adjacencies": 0,
+      "exact_positions": false,
+      "valid_layout": false,
+      "sample_seconds": 12.218192699830979,
+      "error": "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph",
+      "layout_error_kinds": [
+        "missing_ids"
+      ],
+      "source_run": "baseline-mask-frame-v1-20261031T135955Z-a8075fd9"
+    }
+  ]
+}

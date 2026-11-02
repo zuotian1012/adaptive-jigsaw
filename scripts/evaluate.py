@@ -1,4 +1,6 @@
-"""预测布局评价入口（待实现）。"""
+"""Evaluate a prediction independently of the solver."""
+
+from adaptive_jigsaw.evaluation.metrics import main
 
 if __name__ == "__main__":
-    raise SystemExit("尚未实现：按实验协议计算位置、邻接与整图指标。")
+    raise SystemExit(main())

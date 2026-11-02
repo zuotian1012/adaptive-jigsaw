@@ -1,0 +1,5 @@
+# Keep the registered upstream patch byte-stable on Windows checkouts.
+third_party/patches/*.patch text eol=lf
+# Published evidence hashes must survive Windows checkouts unchanged.
+docs/results/**/*.json text eol=lf
+docs/results/**/*.txt text eol=lf

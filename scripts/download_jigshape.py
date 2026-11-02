@@ -1,4 +1,6 @@
-"""JigShape 数据下载入口（待实现）。"""
+"""按固定版本清单下载最小 JigShape 样本，安装项目后运行。"""
+
+from adaptive_jigsaw.data.sample_download import main
 
 if __name__ == "__main__":
-    raise SystemExit("尚未实现：确认 JigShape 官方下载来源和使用条件后接入下载逻辑。")
+    raise SystemExit(main())

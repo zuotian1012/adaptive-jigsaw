@@ -1,0 +1,111 @@
+{
+  "audit_passed": true,
+  "audited_records": 500,
+  "independently_counted_predictions": 464,
+  "groups": {
+    "DIV2K": {
+      "sample_count": 21,
+      "statuses": {
+        "ok": 18,
+        "geometry_failed": 1,
+        "extraction_failed": 2
+      },
+      "completed": 18,
+      "valid_layouts": 18,
+      "exact_position_matches": 17,
+      "exact_position_rate": 0.8095238095238095,
+      "correct_positions": 286,
+      "expected_pieces": 336,
+      "position_accuracy": 0.8511904761904762,
+      "correct_directed_adjacencies": 854,
+      "expected_directed_adjacencies": 1008,
+      "adjacency_recall": 0.8472222222222222,
+      "input_geometry_supported": 21,
+      "translation_audits_passed": 18,
+      "denominator_note": "All frozen samples, including preprocessing, geometry, solver failures and timeouts."
+    },
+    "DIV8K": {
+      "sample_count": 33,
+      "statuses": {
+        "ok": 32,
+        "geometry_failed": 1
+      },
+      "completed": 32,
+      "valid_layouts": 32,
+      "exact_position_matches": 31,
+      "exact_position_rate": 0.9393939393939394,
+      "correct_positions": 510,
+      "expected_pieces": 528,
+      "position_accuracy": 0.9659090909090909,
+      "correct_directed_adjacencies": 1526,
+      "expected_directed_adjacencies": 1584,
+      "adjacency_recall": 0.9633838383838383,
+      "input_geometry_supported": 33,
+      "translation_audits_passed": 32,
+      "denominator_note": "All frozen samples, including preprocessing, geometry, solver failures and timeouts."
+    },
+    "Unsplash": {
+      "sample_count": 446,
+      "statuses": {
+        "ok": 414,
+        "geometry_failed": 6,
+        "extraction_failed": 18,
+        "preprocess_failed": 8
+      },
+      "completed": 414,
+      "valid_layouts": 411,
+      "exact_position_matches": 402,
+      "exact_position_rate": 0.9013452914798207,
+      "correct_positions": 6569,
+      "expected_pieces": 7136,
+      "position_accuracy": 0.9205437219730942,
+      "correct_directed_adjacencies": 19678,
+      "expected_directed_adjacencies": 21408,
+      "adjacency_recall": 0.9191890881913304,
+      "input_geometry_supported": 438,
+      "translation_audits_passed": 414,
+      "denominator_note": "All frozen samples, including preprocessing, geometry, solver failures and timeouts."
+    }
+  },
+  "correct_position_histogram": {
+    "16": 450,
+    "0": 36,
+    "14": 9,
+    "11": 1,
+    "12": 1,
+    "1": 1,
+    "2": 1,
+    "13": 1
+  },
+  "failure_reasons": {
+    "ValueError: Mask-grid placement requires a complete unique fixed-orientation graph": 8,
+    "ValueError: A body side has both significant inward and outward excursions": 8,
+    "ValueError: Mask lacks a dominant axis-aligned body boundary": 8,
+    "ValueError: Piece 3: Expected one foreground component, found 5": 1,
+    "ValueError: Piece 6: Expected one foreground component, found 12": 1,
+    "ValueError: Piece 10: Expected one foreground component, found 2": 1,
+    "ValueError: Piece 0: Expected one foreground component, found 16": 1,
+    "ValueError: Piece 4: Expected one foreground component, found 4": 1,
+    "ValueError: Contour does not contain the four inferred body corners": 4,
+    "ValueError: Piece 1: Expected one foreground component, found 3": 1,
+    "ValueError: Piece 1: Expected one foreground component, found 58": 1,
+    "ValueError: Piece 4: Expected one foreground component, found 3": 1
+  },
+  "completed_invalid_layouts": [
+    "Unsplash_7CQVBNo7uvM",
+    "Unsplash_IyclqtcaHiU",
+    "Unsplash_N5hP0vbZO1g"
+  ],
+  "successful_solver_seconds": {
+    "count": 464,
+    "median": 5.442590949940495,
+    "p95": 5.625137049984187
+  },
+  "wall_seconds": 678.9936933999415,
+  "frame_edge_audits_passed": 472,
+  "failure_stages": {
+    "geometry_placement": 8,
+    "extract": 20,
+    "preprocess": 8
+  }
+}

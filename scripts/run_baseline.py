@@ -1,4 +1,6 @@
-"""原始 Zolver 基线运行入口（待实现）。"""
+"""Run one prepared sample and export the original Zolver prediction."""
+
+from adaptive_jigsaw.solvers.zolver import main
 
 if __name__ == "__main__":
-    raise SystemExit("尚未实现：引入并锁定 Zolver 上游版本后接入基线求解。")
+    raise SystemExit(main())

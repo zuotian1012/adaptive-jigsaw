@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "path": "train/grid_16x16/DIV2K_0001/layout.png",
+      "sha256": "c746a4127d53a970216dfdec5fcf09fc29b90a79ab407a469db298f36b101d5a",
+      "size": 6994836
+    }
+  ],
+  "grid_size": 16,
+  "license": "CC-BY-4.0 (repository declaration; retain source attribution)",
+  "repo_id": "ShawnLi02/JigShape-Train",
+  "revision": "636aee0513ce75488f455555d1ad8f595c5c5044",
+  "sample_id": "DIV2K_0001",
+  "split": "train"
+}

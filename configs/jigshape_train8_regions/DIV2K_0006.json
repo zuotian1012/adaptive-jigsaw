@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "puzzle_id": "train/grid_4x4/DIV2K_0006",
+  "input_path": "train/grid_4x4/DIV2K_0006/layout.png",
+  "input_sha256": "7a9e1180b878663a236e657fa3d4f02eedc472e402e7555d7d55a22b61b8b00c",
+  "image_size_wh": [
+    724,
+    744
+  ],
+  "background_rgb": [
+    240,
+    240,
+    240
+  ],
+  "minimum_piece_area": 1000,
+  "identity_source": {
+    "type": "manually_transcribed_visible_input_labels",
+    "verified_date": "2026-10-31",
+    "scope": "This exact layout SHA only; not inferred from solution labels or contour order.",
+    "region_basis": "All 16 visible input labels and piece bodies visually checked in the frozen train8 input review; ROIs exclude labels. IDs transcribed from the image, not from target positions.",
+    "ground_truth_used": false,
+    "review_artifacts": "runs/train8-input-review-20261031/visible_labels.png and raw_layouts.png"
+  },
+  "regions": [
+    {
+      "piece_id": "0",
+      "roi_xyxy": [
+        5,
+        5,
+        173,
+        173
+      ]
+    },
+    {
+      "piece_id": "1",
+      "roi_xyxy": [
+        183,
+        5,
+        351,
+        173
+      ]
+    },
+    {
+      "piece_id": "2",
+      "roi_xyxy": [
+        361,
+        5,
+        529,
+        173
+      ]
+    },
+    {
+      "piece_id": "3",
+      "roi_xyxy": [
+        539,
+        5,
+        707,
+        173
+      ]
+    },
+    {
+      "piece_id": "4",
+      "roi_xyxy": [
+        5,
+        183,
+        173,
+        351
+      ]
+    },
+    {
+      "piece_id": "5",
+      "roi_xyxy": [
+        183,
+        183,
+        351,
+        351
+      ]
+    },
+    {
+      "piece_id": "6",
+      "roi_xyxy": [
+        361,
+        183,
+        529,
+        351
+      ]
+    },
+    {
+      "piece_id": "7",
+      "roi_xyxy": [
+        539,
+        183,
+        707,
+        351
+      ]
+    },
+    {
+      "piece_id": "8",
+      "roi_xyxy": [
+        5,
+        361,
+        173,
+        529
+      ]
+    },
+    {
+      "piece_id": "9",
+      "roi_xyxy": [
+        183,
+        361,
+        351,
+        529
+      ]
+    },
+    {
+      "piece_id": "10",
+      "roi_xyxy": [
+        361,
+        361,
+        529,
+        529
+      ]
+    },
+    {
+      "piece_id": "11",
+      "roi_xyxy": [
+        539,
+        361,
+        707,
+        529
+      ]
+    },
+    {
+      "piece_id": "12",
+      "roi_xyxy": [
+        5,
+        539,
+        173,
+        707
+      ]
+    },
+    {
+      "piece_id": "13",
+      "roi_xyxy": [
+        183,
+        539,
+        351,
+        707
+      ]
+    },
+    {
+      "piece_id": "14",
+      "roi_xyxy": [
+        361,
+        539,
+        529,
+        707
+      ]
+    },
+    {
+      "piece_id": "15",
+      "roi_xyxy": [
+        539,
+        539,
+        707,
+        707
+      ]
+    }
+  ]
+}

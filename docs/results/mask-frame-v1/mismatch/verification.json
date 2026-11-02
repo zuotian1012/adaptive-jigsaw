@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "records": 1500,
+  "diagnostic_samples": 12,
+  "queries": 1216,
+  "candidate_pairs": 76930,
+  "baseline_sources_and_record_log_hashes_unchanged": true,
+  "report_links_checked": true,
+  "figures_visually_checked": true,
+  "source_hashes": {
+    "src/adaptive_jigsaw/evaluation/mismatch.py": "b6d499cea0f3e748ac5d0269e5c5c3488268a86ac7bab851d110b8af55aac0a2",
+    "src/adaptive_jigsaw/evaluation/edge_probe.py": "12d03d03fe46ddd86008b6aeb900f7b56907fa3f449ae4125e9b36f3a1225a9e",
+    "scripts/analyze_mismatches.py": "b77e48754fb287ca34af159cd5546a0d32203f4af8c7c00e0f9900387be06123",
+    "scripts/run_edge_probes.py": "5174991218b4eca898ad0c44e3d21710ec8419f8d3c8f336b114fbad4c51eb12",
+    "scripts/summarize_mismatches.py": "15a1c885abca28bddb775c141d31d372424adde7d46afef7d6918d51070c4429",
+    "scripts/plot_mismatches.py": "12017d50eb14c487300d4061852421a55dd3b6a602a81503e54d8b3ce1a25758",
+    "tests/test_mismatch.py": "0bb5355f2494ba6cb3cf8c934621e394bc05729f518b874c852eeb320bd57770"
+  },
+  "report_sha256": "20195fa46e1e68a14d843789078ef8a43649868a7c04e4639285b09f4a32a69e"
+}

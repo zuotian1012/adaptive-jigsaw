@@ -1,0 +1,735 @@
+{
+  "samples": [
+    {
+      "spec": {
+        "grid": 4,
+        "category": "legal_wrong",
+        "sample_id": "Unsplash_Og_MdHmMUjM",
+        "prepared_sample": "data/prepared/JigShape/1262def62441e128/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T124757Z-49253719",
+        "puzzle_id": "train/grid_4x4/Unsplash_Og_MdHmMUjM",
+        "query_limit": 128
+      },
+      "step": 2,
+      "phase": "border",
+      "neighbors": [
+        [
+          "13",
+          "N"
+        ]
+      ],
+      "chosen": {
+        "piece_id": "7",
+        "score": 2.947978193866496,
+        "terms": [
+          {
+            "neighbor": "13",
+            "query_direction": "N",
+            "score": 2.947978193866496
+          }
+        ]
+      },
+      "true_alternative": {
+        "piece_id": "9",
+        "score": 4.016330347190845,
+        "terms": [
+          {
+            "neighbor": "13",
+            "query_direction": "N",
+            "score": 4.016330347190845
+          }
+        ]
+      },
+      "true_piece_still_unplaced": true,
+      "true_rank_in_local_pool": [
+        3,
+        3
+      ],
+      "local_pool_size": 3,
+      "candidates": [
+        {
+          "piece_id": "10",
+          "score": 2.9447592147258144,
+          "terms": [
+            {
+              "neighbor": "13",
+              "query_direction": "N",
+              "score": 2.9447592147258144
+            }
+          ]
+        },
+        {
+          "piece_id": "7",
+          "score": 2.947978193866496,
+          "terms": [
+            {
+              "neighbor": "13",
+              "query_direction": "N",
+              "score": 2.947978193866496
+            }
+          ]
+        },
+        {
+          "piece_id": "9",
+          "score": 4.016330347190845,
+          "terms": [
+            {
+              "neighbor": "13",
+              "query_direction": "N",
+              "score": 4.016330347190845
+            }
+          ]
+        }
+      ],
+      "scope": "Static sum at first erroneous slot. Includes phase, orientation, head/hole, border alignment; omits live corner/size filtering. Not a captured best_diff trace."
+    },
+    {
+      "spec": {
+        "grid": 4,
+        "category": "invalid_output",
+        "sample_id": "Unsplash_IyclqtcaHiU",
+        "prepared_sample": "data/prepared/JigShape/883ef4b9cf2104b8/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T124700Z-c579e9f4",
+        "puzzle_id": "train/grid_4x4/Unsplash_IyclqtcaHiU",
+        "query_limit": 128
+      },
+      "step": 5,
+      "phase": "border",
+      "neighbors": [
+        [
+          "1",
+          "E"
+        ]
+      ],
+      "chosen": {
+        "piece_id": "3",
+        "score": 0.26649041851934036,
+        "terms": [
+          {
+            "neighbor": "1",
+            "query_direction": "E",
+            "score": 0.26649041851934036
+          }
+        ]
+      },
+      "true_alternative": {
+        "piece_id": "6",
+        "score": 0.30110543540053525,
+        "terms": [
+          {
+            "neighbor": "1",
+            "query_direction": "E",
+            "score": 0.30110543540053525
+          }
+        ]
+      },
+      "true_piece_still_unplaced": true,
+      "true_rank_in_local_pool": [
+        2,
+        2
+      ],
+      "local_pool_size": 2,
+      "candidates": [
+        {
+          "piece_id": "3",
+          "score": 0.26649041851934036,
+          "terms": [
+            {
+              "neighbor": "1",
+              "query_direction": "E",
+              "score": 0.26649041851934036
+            }
+          ]
+        },
+        {
+          "piece_id": "6",
+          "score": 0.30110543540053525,
+          "terms": [
+            {
+              "neighbor": "1",
+              "query_direction": "E",
+              "score": 0.30110543540053525
+            }
+          ]
+        }
+      ],
+      "scope": "Static sum at first erroneous slot. Includes phase, orientation, head/hole, border alignment; omits live corner/size filtering. Not a captured best_diff trace."
+    },
+    {
+      "spec": {
+        "grid": 8,
+        "category": "legal_wrong",
+        "sample_id": "DIV8K_0506",
+        "prepared_sample": "data/prepared/JigShape/685b246c822f6c21/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T125811Z-2b8cb095",
+        "puzzle_id": "train/grid_8x8/DIV8K_0506",
+        "query_limit": 128
+      },
+      "step": 24,
+      "phase": "border",
+      "neighbors": [
+        [
+          "44",
+          "E"
+        ]
+      ],
+      "chosen": {
+        "piece_id": "49",
+        "score": 1084.9585073094308,
+        "terms": [
+          {
+            "neighbor": "44",
+            "query_direction": "E",
+            "score": 1084.9585073094308
+          }
+        ]
+      },
+      "true_alternative": {
+        "piece_id": "18",
+        "score": 1156.2931287548613,
+        "terms": [
+          {
+            "neighbor": "44",
+            "query_direction": "E",
+            "score": 1156.2931287548613
+          }
+        ]
+      },
+      "true_piece_still_unplaced": true,
+      "true_rank_in_local_pool": [
+        2,
+        2
+      ],
+      "local_pool_size": 4,
+      "candidates": [
+        {
+          "piece_id": "18",
+          "score": 1156.2931287548613,
+          "terms": [
+            {
+              "neighbor": "44",
+              "query_direction": "E",
+              "score": 1156.2931287548613
+            }
+          ]
+        },
+        {
+          "piece_id": "2",
+          "score": 1609.624425922736,
+          "terms": [
+            {
+              "neighbor": "44",
+              "query_direction": "E",
+              "score": 1609.624425922736
+            }
+          ]
+        },
+        {
+          "piece_id": "24",
+          "score": 1186.613454608478,
+          "terms": [
+            {
+              "neighbor": "44",
+              "query_direction": "E",
+              "score": 1186.613454608478
+            }
+          ]
+        },
+        {
+          "piece_id": "49",
+          "score": 1084.9585073094308,
+          "terms": [
+            {
+              "neighbor": "44",
+              "query_direction": "E",
+              "score": 1084.9585073094308
+            }
+          ]
+        }
+      ],
+      "scope": "Static sum at first erroneous slot. Includes phase, orientation, head/hole, border alignment; omits live corner/size filtering. Not a captured best_diff trace."
+    },
+    {
+      "spec": {
+        "grid": 8,
+        "category": "invalid_output",
+        "sample_id": "Unsplash_Xh4yVFNT5iw",
+        "prepared_sample": "data/prepared/JigShape/1a7eab57fa17405d/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T133242Z-36cd6701",
+        "puzzle_id": "train/grid_8x8/Unsplash_Xh4yVFNT5iw",
+        "query_limit": 128
+      },
+      "step": 5,
+      "phase": "border",
+      "neighbors": [
+        [
+          "57",
+          "E"
+        ]
+      ],
+      "chosen": {
+        "piece_id": "27",
+        "score": 189.95307368622284,
+        "terms": [
+          {
+            "neighbor": "57",
+            "query_direction": "E",
+            "score": 189.95307368622284
+          }
+        ]
+      },
+      "true_alternative": {
+        "piece_id": "45",
+        "score": 203.36008669200504,
+        "terms": [
+          {
+            "neighbor": "57",
+            "query_direction": "E",
+            "score": 203.36008669200504
+          }
+        ]
+      },
+      "true_piece_still_unplaced": true,
+      "true_rank_in_local_pool": [
+        2,
+        2
+      ],
+      "local_pool_size": 2,
+      "candidates": [
+        {
+          "piece_id": "27",
+          "score": 189.95307368622284,
+          "terms": [
+            {
+              "neighbor": "57",
+              "query_direction": "E",
+              "score": 189.95307368622284
+            }
+          ]
+        },
+        {
+          "piece_id": "45",
+          "score": 203.36008669200504,
+          "terms": [
+            {
+              "neighbor": "57",
+              "query_direction": "E",
+              "score": 203.36008669200504
+            }
+          ]
+        }
+      ],
+      "scope": "Static sum at first erroneous slot. Includes phase, orientation, head/hole, border alignment; omits live corner/size filtering. Not a captured best_diff trace."
+    },
+    {
+      "spec": {
+        "grid": 16,
+        "category": "legal_wrong",
+        "sample_id": "DIV2K_0288",
+        "prepared_sample": "data/prepared/JigShape/9b9c8f7b399b0723/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T125916Z-599c1200",
+        "puzzle_id": "train/grid_16x16/DIV2K_0288",
+        "query_limit": 128
+      },
+      "step": 214,
+      "phase": "middle",
+      "neighbors": [
+        [
+          "34",
+          "W"
+        ],
+        [
+          "29",
+          "N"
+        ]
+      ],
+      "chosen": {
+        "piece_id": "234",
+        "score": 1115.2930686319016,
+        "terms": [
+          {
+            "neighbor": "34",
+            "query_direction": "W",
+            "score": 659.8719190578588
+          },
+          {
+            "neighbor": "29",
+            "query_direction": "N",
+            "score": 455.42114957404283
+          }
+        ]
+      },
+      "true_alternative": {
+        "piece_id": "81",
+        "score": 1413.1617463680361,
+        "terms": [
+          {
+            "neighbor": "34",
+            "query_direction": "W",
+            "score": 1093.139866892616
+          },
+          {
+            "neighbor": "29",
+            "query_direction": "N",
+            "score": 320.0218794754201
+          }
+        ]
+      },
+      "true_piece_still_unplaced": true,
+      "true_rank_in_local_pool": [
+        3,
+        3
+      ],
+      "local_pool_size": 13,
+      "candidates": [
+        {
+          "piece_id": "111",
+          "score": 4696.662727586272,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 3190.216617592
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 1506.4461099942714
+            }
+          ]
+        },
+        {
+          "piece_id": "115",
+          "score": 3069.3738824087422,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 1315.8221361170702
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 1753.5517462916723
+            }
+          ]
+        },
+        {
+          "piece_id": "136",
+          "score": 1335.9063423371672,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 719.8548622413668
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 616.0514800958002
+            }
+          ]
+        },
+        {
+          "piece_id": "149",
+          "score": 8905.275557073754,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 5126.90261620894
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 3778.3729408648132
+            }
+          ]
+        },
+        {
+          "piece_id": "15",
+          "score": 8096.530295525898,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 4051.7207265056622
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 4044.809569020235
+            }
+          ]
+        },
+        {
+          "piece_id": "196",
+          "score": 7105.929875251366,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 4152.188972033256
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 2953.740903218111
+            }
+          ]
+        },
+        {
+          "piece_id": "234",
+          "score": 1115.2930686319016,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 659.8719190578588
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 455.42114957404283
+            }
+          ]
+        },
+        {
+          "piece_id": "247",
+          "score": 6210.524181896669,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 3194.8667073209454
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 3015.6574745757234
+            }
+          ]
+        },
+        {
+          "piece_id": "27",
+          "score": 5495.978788416047,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 2212.913116617964
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 3283.0656717980833
+            }
+          ]
+        },
+        {
+          "piece_id": "3",
+          "score": 2266.6311827236573,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 953.0724875932757
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 1313.5586951303817
+            }
+          ]
+        },
+        {
+          "piece_id": "47",
+          "score": 1856.3355784829873,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 1011.2176000668384
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 845.117978416149
+            }
+          ]
+        },
+        {
+          "piece_id": "81",
+          "score": 1413.1617463680361,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 1093.139866892616
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 320.0218794754201
+            }
+          ]
+        },
+        {
+          "piece_id": "92",
+          "score": 4783.963362693953,
+          "terms": [
+            {
+              "neighbor": "34",
+              "query_direction": "W",
+              "score": 1886.9220299993165
+            },
+            {
+              "neighbor": "29",
+              "query_direction": "N",
+              "score": 2897.041332694637
+            }
+          ]
+        }
+      ],
+      "scope": "Static sum at first erroneous slot. Includes phase, orientation, head/hole, border alignment; omits live corner/size filtering. Not a captured best_diff trace."
+    },
+    {
+      "spec": {
+        "grid": 16,
+        "category": "invalid_output",
+        "sample_id": "Unsplash_8xtJFOxGJhw",
+        "prepared_sample": "data/prepared/JigShape/3964f5005a672a08/sample.json",
+        "baseline_run": "runs/baseline-mask-frame-v1-20261031T150319Z-7f655bb7",
+        "puzzle_id": "train/grid_16x16/Unsplash_8xtJFOxGJhw",
+        "query_limit": 128
+      },
+      "step": 2,
+      "phase": "border",
+      "neighbors": [
+        [
+          "193",
+          "N"
+        ]
+      ],
+      "chosen": {
+        "piece_id": "249",
+        "score": 806.769908749916,
+        "terms": [
+          {
+            "neighbor": "193",
+            "query_direction": "N",
+            "score": 806.769908749916
+          }
+        ]
+      },
+      "true_alternative": {
+        "piece_id": "148",
+        "score": 1144.0669855419483,
+        "terms": [
+          {
+            "neighbor": "193",
+            "query_direction": "N",
+            "score": 1144.0669855419483
+          }
+        ]
+      },
+      "true_piece_still_unplaced": true,
+      "true_rank_in_local_pool": [
+        5,
+        5
+      ],
+      "local_pool_size": 8,
+      "candidates": [
+        {
+          "piece_id": "148",
+          "score": 1144.0669855419483,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 1144.0669855419483
+            }
+          ]
+        },
+        {
+          "piece_id": "159",
+          "score": 887.7619584865404,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 887.7619584865404
+            }
+          ]
+        },
+        {
+          "piece_id": "161",
+          "score": 814.2530733264945,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 814.2530733264945
+            }
+          ]
+        },
+        {
+          "piece_id": "172",
+          "score": 7203.63762612144,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 7203.63762612144
+            }
+          ]
+        },
+        {
+          "piece_id": "249",
+          "score": 806.769908749916,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 806.769908749916
+            }
+          ]
+        },
+        {
+          "piece_id": "55",
+          "score": 5878.445356914905,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 5878.445356914905
+            }
+          ]
+        },
+        {
+          "piece_id": "81",
+          "score": 8985.760346531593,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 8985.760346531593
+            }
+          ]
+        },
+        {
+          "piece_id": "99",
+          "score": 706.6772824048454,
+          "terms": [
+            {
+              "neighbor": "193",
+              "query_direction": "N",
+              "score": 706.6772824048454
+            }
+          ]
+        }
+      ],
+      "scope": "Static sum at first erroneous slot. Includes phase, orientation, head/hole, border alignment; omits live corner/size filtering. Not a captured best_diff trace."
+    }
+  ]
+}
