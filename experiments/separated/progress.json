@@ -1,0 +1,13 @@
+{
+  "phase": "training",
+  "pid": 16244,
+  "updated": "2026-12-15T02:01:43",
+  "warmup": 768,
+  "full_processed": 48896,
+  "planned": 89968,
+  "updates": 49648,
+  "failed_inputs": 16,
+  "seconds": 30033.66,
+  "session_cases": 26560,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

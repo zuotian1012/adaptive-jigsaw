@@ -1,0 +1,9 @@
+{
+  "previous": "b3e28e12efe0ed4883e0256962b774cdaa0d549a29406aa2be38ad4404fc8e55",
+  "current": "fc2669623c9480f53ed08c489f094028877720738a584ee2ed3fa78cf9981900",
+  "previous_checkpoint": "ace460c137b276be90b6ec2846cb9c1c590597b182baa2a93716eca4b8336891",
+  "new_checkpoint": "6203dc0b377e87faf18bcfd4b4ae74b40d66a38730bb22647c8fede9595084c1",
+  "position": 23104,
+  "step": 23098,
+  "reason": "Confirm truncated upstream PNG by size and SHA256 and record as extraction failure. Preserve all weights, optimizer, sample order and test inputs."
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "source": "Unsplash_ALXBUzVcruQ",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ALXBUzVcruQ",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ALXBUzVcruQ",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ALXBUzVcruQ",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0221",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0221",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0221",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0221",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UNksPqDxPFY",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UNksPqDxPFY",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UNksPqDxPFY",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UNksPqDxPFY",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0138",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0138",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0138",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0138",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_h1jyIBttST0",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_h1jyIBttST0",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_h1jyIBttST0",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_h1jyIBttST0",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_RmyQy67U3HY",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_RmyQy67U3HY",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_RmyQy67U3HY",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_RmyQy67U3HY",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_9uqpMJ1A0vY",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_9uqpMJ1A0vY",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_9uqpMJ1A0vY",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_9uqpMJ1A0vY",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_AQ9-jKmebjM",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_AQ9-jKmebjM",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_AQ9-jKmebjM",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_AQ9-jKmebjM",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_7JiNQI504Vk",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_7JiNQI504Vk",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_7JiNQI504Vk",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_7JiNQI504Vk",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_L3jDy80E8G4",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_L3jDy80E8G4",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_L3jDy80E8G4",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_L3jDy80E8G4",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_8RWZ93hLktI",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_8RWZ93hLktI",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_8RWZ93hLktI",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_8RWZ93hLktI",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_OUjmbZEcGLk",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_OUjmbZEcGLk",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_OUjmbZEcGLk",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_OUjmbZEcGLk",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1415",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1415",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1415",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1415",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ljcMuR7lDoU",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ljcMuR7lDoU",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ljcMuR7lDoU",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ljcMuR7lDoU",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_cDQVjW0ouWI",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_cDQVjW0ouWI",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_cDQVjW0ouWI",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_cDQVjW0ouWI",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1175",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1175",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1175",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_1175",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_o42CXL0-K90",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_o42CXL0-K90",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_o42CXL0-K90",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_o42CXL0-K90",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_HUmttbWvIzc",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_HUmttbWvIzc",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_HUmttbWvIzc",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_HUmttbWvIzc",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UqKtNG8wOps",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UqKtNG8wOps",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UqKtNG8wOps",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_UqKtNG8wOps",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0405",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0405",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0405",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "DIV8K_0405",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_icoKXy3bDBw",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_icoKXy3bDBw",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_icoKXy3bDBw",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_icoKXy3bDBw",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ycWetpI06GU",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ycWetpI06GU",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ycWetpI06GU",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_ycWetpI06GU",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0583",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0583",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0583",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "DIV2K_0583",
+    "grid": 16,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_hqKPgEVEc-8",
+    "grid": 4,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_hqKPgEVEc-8",
+    "grid": 8,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_hqKPgEVEc-8",
+    "grid": 12,
+    "split": "validation"
+  },
+  {
+    "source": "Unsplash_hqKPgEVEc-8",
+    "grid": 16,
+    "split": "validation"
+  }
+]

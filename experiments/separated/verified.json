@@ -1,0 +1,12 @@
+{
+  "train": "7764662b36e390aa13735e81e0191f8320e49724a7ef469eb4d0bc8157028fd6",
+  "test": "9a88f48efd721823bbd47b0d4d74fce06867a141bc7489becfd0d4484fb5ea1d",
+  "revision": "636aee0513ce75488f455555d1ad8f595c5c5044",
+  "train_sources": 22492,
+  "test_sources": 500,
+  "shared_sources": 0,
+  "train_count": 89968,
+  "test_count": 1500,
+  "verified_layouts": 1500,
+  "verified_targets": 1500
+}

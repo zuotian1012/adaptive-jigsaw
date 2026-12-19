@@ -1,0 +1,20 @@
+[
+  {
+    "source": "DIV2K_0642",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "1a8f09205748081e354a0e068ea9117da15a7b7dc382e33f51eab0318ded7af5"
+  },
+  {
+    "source": "DIV2K_0642",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "4278fa1b59f5c8ee6f3fd99d76488f5e27054b81442495e1b597d39d14122cd3"
+  },
+  {
+    "source": "Unsplash_hcVtC5pgZTY",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "98cc868c1095c546b09dddc0194407b0254bba22495d45221f8db14851f5f474"
+  }
+]

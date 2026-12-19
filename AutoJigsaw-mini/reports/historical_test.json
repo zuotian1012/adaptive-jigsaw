@@ -1,0 +1,46 @@
+{
+  "role": "test",
+  "pilot": false,
+  "cases": 96,
+  "manifest_sha256": "d3a62ba6479d2a34e567a6755ad6692d9755cce0eb4b6856d77596d9c3176c93",
+  "methods": {
+    "de45c8eea869ee60d1ad09aedeea453b091eaafe829a8879a99867d1e964d93b:gate/accurate": {
+      "n": 96,
+      "pa": 0.9992042824074074,
+      "em_count": 95,
+      "failures": 0,
+      "mean_model_search_seconds": 2.0826812229085285,
+      "by_grid": {
+        "4": {
+          "n": 24,
+          "pa": 1.0,
+          "em_count": 24,
+          "failures": 0,
+          "mean_model_search_seconds": 0.20305039998493157
+        },
+        "8": {
+          "n": 24,
+          "pa": 1.0,
+          "em_count": 24,
+          "failures": 0,
+          "mean_model_search_seconds": 0.3753532958216965
+        },
+        "12": {
+          "n": 24,
+          "pa": 0.9968171296296297,
+          "em_count": 23,
+          "failures": 0,
+          "mean_model_search_seconds": 2.0792811999951177
+        },
+        "16": {
+          "n": 24,
+          "pa": 1.0,
+          "em_count": 24,
+          "failures": 0,
+          "mean_model_search_seconds": 5.673039995832369
+        }
+      }
+    }
+  },
+  "transient_method_records": 0
+}

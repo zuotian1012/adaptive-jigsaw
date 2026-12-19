@@ -32,3 +32,16 @@ node_modules/
 !.env.example
 .DS_Store
 Thumbs.db
+
+# Local inputs and runtime state for the CNN experiments
+/baseline-local/
+/tmp/
+/AutoJigsaw-mini/data/mini_cache/
+/AutoJigsaw-mini/runs/
+/experiments/cache/
+/experiments/separated/warmup/
+/experiments/separated/before_input_fix/
+/experiments/separated/interruption.txt
+/experiments/separated/**/*.lock
+/experiments/results/baseline.json
+/experiments/results/preflight-*/

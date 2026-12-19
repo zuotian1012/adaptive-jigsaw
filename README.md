@@ -1,7 +1,27 @@
 # Adaptive Jigsaw
 
-基于 Zolver 和 JigShape 数据，研究颜色与形状匹配的自适应融合。
-计划在统一绿色框架基础上比较原始评分、固定权重、自适应权重三种方法，评价重建质量和运行成本。
+固定朝向拼图求解。系统用 CNN 提取碎片边缘特征，结合颜色与形状完成初步拼接。发现邻接关系冲突时，系统会重新搜索布局，必要时重新提取轮廓。
+
+[论文 PDF](docs/adaptive-jigsaw.pdf) · [半量实验说明与复现步骤](half-run.md) · [九种方案成绩](experiments/separated/half/scores.md) · [纠错案例分析](experiments/separated/half/report.md) · [逐题明细](experiments/separated/half/cases.csv)
+
+## 半量训练结果
+
+主训练处理了 44,992 / 89,968 题。使用该检查点在与 Zolver 相同的 1,500 道 JigShape 拼图上评测，完整方案拼对 **1,446 题（96.40%）**。下表统计整图正确数，要求每块碎片的身份和位置都正确，失败题计入分母。
+
+| 方法 | 4×4 | 8×8 | 16×16 | 整图正确率 |
+|---|---:|---:|---:|---:|
+| Zolver 基线 | 450/500 | 268/500 | 90/500 | 53.87% |
+| CNN 固定融合 | 497/500 | 483/500 | 450/500 | 95.33% |
+| 门控 CNN 全搜索 | 496/500 | 482/500 | 451/500 | 95.27% |
+| 门控 CNN + 选择性复核 + 轮廓重看 | 500/500 | 489/500 | 457/500 | **96.40%** |
+
+与使用同一网络的门控全搜索相比，完整方案多拼对 17 题。与 Zolver 的比较还包含感知、约束和搜索方式的变化。训练已按源图排除这 500 个测试来源，部分测试题曾用于早期方案分析。
+
+[模型与评测记录](experiments/separated/half/) · [训练与评测代码](experiments/) · [网络与求解器](AutoJigsaw-mini/) · [数据隔离核验](experiments/separated/verified.json)
+
+## Zolver 基线
+
+以下记录原始基线的实现、环境与复现方式。神经网络实验有独立的[依赖与运行说明](half-run.md)。
 
 **研究范围：只研究固定朝向碎片的拼图算法。后续 baseline 统一指绿色主体框架适配后的原始评分版本 `mask-frame-v1`；固定权重、自适应权重共用相同输入、框架和求解约束。框架识别修正是实验基础，不作为算法改进点，也不再使用旧框架结果作对照。**
 
@@ -13,7 +33,7 @@
 
 运行新套件：`.venv/Scripts/python.exe scripts/run_frame_baselines.py`。中断后使用 `--resume runs/frame-suite-实际目录`，仍在运行时不要重复启动。
 
-## 已验证的能力
+## 基线已验证的能力
 
 | 内容 | 实际状态 |
 | --- | --- |
@@ -31,11 +51,11 @@
 | 小批基线 | 当前框架模式下 8 张开发样本全部拼对，已核验纯平移 |
 | 自动测试 | 61 项通过，覆盖框架切边、身份、评价、断点续跑及套件协调 |
 | 当前 baseline | 三组各 500 张完成并全量复核；整图依次 450/500、268/500、90/500；成功导出全部通过纯平移检查 |
-| 后续模块 | 通用 OCR、固定/自适应评分与训练尚未实现 |
+| 后续模块 | 原基线未包含通用 OCR、固定/自适应评分与训练 |
 
 证据见 [第一工作包验证记录](docs/first_step_validation.md)、[输入适配记录](docs/data_preparation.md) 和 [首张 baseline 报告](docs/single_sample_baseline.md)。本地运行产物位于 `runs/`，原始及处理后数据位于 `data/`，均不纳入 Git。
 
-## 环境准备
+## 基线环境准备
 
 在项目根目录执行，推荐 CPython 3.11：
 
@@ -47,9 +67,9 @@ python -m venv .venv
 ```
 
 `requirements.txt` 保存依赖范围，`requirements-win-py311.lock.txt` 保存本次实际验证的精确版本。
-尚未验证其他 Python 或操作系统组合。训练框架尚未加入。
+尚未验证其他 Python 或操作系统组合。神经网络训练使用独立环境。
 
-## 当前实验入口
+## 基线实验入口
 
 输入已准备好的本机，使用以下套件完成三种尺寸各 500 张、逐张评价和全量复核。仍在运行时不要重复启动。
 
@@ -104,7 +124,7 @@ numba_cache/           本次运行的冷缓存
 
 Zolver 子模块路径为 `third_party/Zolver/`，提交为 `c1bfa2f3a2cf75a38a1fbc7480d41d518884e658`。
 `.gitmodules` 指向原作者 [Kawaboongawa/Zolver](https://github.com/Kawaboongawa/Zolver)，现有本地 origin 仍保留 Gitee 镜像。
-来源记录见 [UPSTREAM.json](third_party/UPSTREAM.json)，修改边界见 [兼容记录](docs/baseline_changes.md)，保留原始 [MIT License](third_party/Zolver/LICENSE)。
+来源记录见 [UPSTREAM.json](third_party/UPSTREAM.json)，修改边界见 [兼容记录](docs/baseline_changes.md)，保留原始 [MIT License](https://github.com/Kawaboongawa/Zolver/blob/c1bfa2f3a2cf75a38a1fbc7480d41d518884e658/LICENSE)。
 干净递归克隆尚未验证。
 
 三份 YAML 已统一路径大小写并填写提交号，仍是尚未接入执行逻辑的实验模板。
@@ -116,7 +136,7 @@ Zolver 子模块路径为 `third_party/Zolver/`，提交为 `c1bfa2f3a2cf75a38a1
 上游 GUI 入口为 `third_party/Zolver/main.py`，本次未验证 GUI。
 上游 `main_no_gui.py` 仍使用 `fork`，普通分支只构造对象；当前可用入口是本项目的冒烟适配器。
 
-## 下一步
+## 原基线的后续计划
 
 1. 根据错配分析，在独立版本中验证回退、重复占位与网格边界保护；保留现有 baseline。
 2. 先验证颜色／形状特征的区分能力，再开展固定权重、自适应权重实验；所有方法共用输入、框架和求解约束。

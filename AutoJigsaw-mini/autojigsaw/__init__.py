@@ -1,0 +1,2 @@
+"""AutoJigsaw fixed-orientation experiment."""
+

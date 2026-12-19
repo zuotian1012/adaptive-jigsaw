@@ -1,0 +1,379 @@
+{
+  "role": "dev",
+  "pilot": false,
+  "cases": 48,
+  "manifest_sha256": "d3a62ba6479d2a34e567a6755ad6692d9755cce0eb4b6856d77596d9c3176c93",
+  "methods": {
+    "de45c8eea869ee60d1ad09aedeea453b091eaafe829a8879a99867d1e964d93b:fixed/accurate": {
+      "n": 48,
+      "pa": 0.9626374421296297,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.4615605333286417,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.4401283416567215
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.9869791666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.40392678332864307
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9456018518518517,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.7879193666643307
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.91796875,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 7.214267641664871
+        }
+      }
+    },
+    "de45c8eea869ee60d1ad09aedeea453b091eaafe829a8879a99867d1e964d93b:fixed/sum": {
+      "n": 48,
+      "pa": 0.9626374421296297,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.470838881235977,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.4416711666272022
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.9869791666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.4067133083202255
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9456018518518517,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.7963012666635525
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.91796875,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 7.238669783332928
+        }
+      }
+    },
+    "de45c8eea869ee60d1ad09aedeea453b091eaafe829a8879a99867d1e964d93b:fixed/mlp": {
+      "n": 48,
+      "pa": 0.9626374421296297,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.4772295833123885,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.44175407496125746
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.9869791666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.4102827499931057
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9456018518518517,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.804290558298817
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.91796875,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 7.2525909499963745
+        }
+      }
+    },
+    "de45c8eea869ee60d1ad09aedeea453b091eaafe829a8879a99867d1e964d93b:fixed/transformer": {
+      "n": 48,
+      "pa": 0.9626374421296297,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.4919058020823286,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.4422989083104767
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.9869791666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.41829632500108954
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9456018518518517,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.8235710166724555
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.91796875,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 7.283456958345293
+        }
+      }
+    },
+    "de45c8eea869ee60d1ad09aedeea453b091eaafe829a8879a99867d1e964d93b:gate/accurate": {
+      "n": 48,
+      "pa": 0.9690755208333334,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.553875702076766,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.05388244163865844
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.9908854166666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.37702846667768125
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.96875,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 2.030164383322699
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.9166666666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 7.754427516668026
+        }
+      }
+    },
+    "67c2946b9cfb379e750871dcca782b13eda58351ed2d30dd352d72f032953da1:fixed/accurate": {
+      "n": 48,
+      "pa": 0.9638671875,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.220558781242289,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.0517185499969249
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.984375,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.35765998331286636
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9479166666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.8304655583148512
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.9231770833333334,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 6.642391033344514
+        }
+      }
+    },
+    "67c2946b9cfb379e750871dcca782b13eda58351ed2d30dd352d72f032953da1:fixed/sum": {
+      "n": 48,
+      "pa": 0.9638671875,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.229124168739266,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.05255491666806241
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.984375,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.3599082083092071
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9479166666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.8384850333095528
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.9231770833333334,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 6.665548516670242
+        }
+      }
+    },
+    "67c2946b9cfb379e750871dcca782b13eda58351ed2d30dd352d72f032953da1:fixed/mlp": {
+      "n": 48,
+      "pa": 0.9638671875,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.2360398499901444,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.05304019167670049
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.984375,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.3634836082831801
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9479166666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.8473433583082322
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.9231770833333334,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 6.680292241692466
+        }
+      }
+    },
+    "67c2946b9cfb379e750871dcca782b13eda58351ed2d30dd352d72f032953da1:fixed/transformer": {
+      "n": 48,
+      "pa": 0.9638671875,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.2508771729141395,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.053758608332524695
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.984375,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.3718178999843076
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9479166666666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 1.865121433327052
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.9231770833333334,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 6.712810750012674
+        }
+      }
+    },
+    "67c2946b9cfb379e750871dcca782b13eda58351ed2d30dd352d72f032953da1:gate/accurate": {
+      "n": 48,
+      "pa": 0.9677824797453703,
+      "em_count": 45,
+      "failures": 0,
+      "mean_model_search_seconds": 2.48047330416739,
+      "by_grid": {
+        "4": {
+          "n": 12,
+          "pa": 1.0,
+          "em_count": 12,
+          "failures": 0,
+          "mean_model_search_seconds": 0.05238623333085949
+        },
+        "8": {
+          "n": 12,
+          "pa": 0.9908854166666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 0.38836702503613196
+        },
+        "12": {
+          "n": 12,
+          "pa": 0.9293981481481483,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 2.3309039249725174
+        },
+        "16": {
+          "n": 12,
+          "pa": 0.9508463541666666,
+          "em_count": 11,
+          "failures": 0,
+          "mean_model_search_seconds": 7.15023603333005
+        }
+      }
+    }
+  },
+  "transient_method_records": 0
+}

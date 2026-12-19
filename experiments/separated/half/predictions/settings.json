@@ -1,0 +1,51 @@
+{
+  "checkpoint": "95db35fb14685733cac4240751058069f6def9515fc04b1ff2665ed1913df576",
+  "ledger": "2dc204109c5cd4b202ec8033c8fa8d3c86f6d442ac58e395922c45d9445e12ea",
+  "test": "9a88f48efd721823bbd47b0d4d74fce06867a141bc7489becfd0d4484fb5ea1d",
+  "templates": {
+    "4": {
+      "source": "Unsplash_Ji1UmOF9hbY",
+      "grid": 4,
+      "split": "train",
+      "layout_sha256": "87fd68fe1667c5611ae0e7eda4ab64dadc14bd2860894f16cc713dcd79e6ff9c"
+    },
+    "8": {
+      "source": "Unsplash_Ji1UmOF9hbY",
+      "grid": 8,
+      "split": "train",
+      "layout_sha256": "cc7ec3d0c27811f4dd6ca8a9b4c6e15ad25f53dd5d0c90852b7bc394a4d6d7b3"
+    },
+    "16": {
+      "source": "Unsplash_Ji1UmOF9hbY",
+      "grid": 16,
+      "split": "train",
+      "layout_sha256": "ac08c00196b2968f37a3ed883801a20208ef08a3c500e6f4563ce4fe537e2890"
+    }
+  },
+  "methods": [
+    "cnn",
+    "fixed",
+    "sum",
+    "mlp",
+    "transformer",
+    "gate",
+    "quick",
+    "controller",
+    "reobserve"
+  ],
+  "workers": 2,
+  "python": "3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:29:43) [MSC v.1943 64 bit (AMD64)]",
+  "torch": "2.12.1+cpu",
+  "numpy": "1.26.4",
+  "opencv": "4.11.0",
+  "scripts": {
+    "separated_eval.py": "08acb826096d65bee2368dab893fbca63ae0f4622d0f5fd62b4c4a6ac9c38f57",
+    "compare.py": "39dd44571fc57f0f969eeb2fa59c0f2a47e671c7a514cfc7b321c2882b79f852",
+    "reason.py": "b0281b68776bef359029df926b87d08a6e874c2f8d16a610f2011e525ab644f4",
+    "reobserve.py": "1a2ecc41655ab1ca5a61cd5d233fde064d4b395b5e6dd4cf84f53ab7999ddb97",
+    "check.py": "5fb157a7a48c8bc2959bd797a6cf797e27d98f888a6090964b7a8a1a00e4bd6e",
+    "assembly.py": "52d051ef3be1e86f62d276d1ace7745ba747587e3971f961c92d16b31261b9d1",
+    "data_stream.py": "0219767bb4fbeaaa7163f897734d2c59882a073ec9af54dd1b1a4d5882f1c9c9",
+    "metrics.py": "0494cd014b326cbd9cdd5052e51a1c67d3dea8a21642aefa6b149b0787ba77b9"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "revision": "636aee0513ce75488f455555d1ad8f595c5c5044",
+  "index_sha256": "da5f493ced151aba6d056fe489f3eaf2d3627ae08027a85a582a99c853387d33",
+  "official": {
+    "validation": 250,
+    "test": 500,
+    "train": 22992
+  },
+  "cohorts": {
+    "baseline": {
+      "instances": 1500,
+      "sources": 500,
+      "train_sources": 500,
+      "train_instances": 1500,
+      "eligible_after_train_filter": 0,
+      "reasons": {
+        "official_train": 1500
+      }
+    },
+    "train8": {
+      "instances": 8,
+      "sources": 8,
+      "train_sources": 8,
+      "train_instances": 8,
+      "eligible_after_train_filter": 0,
+      "reasons": {
+        "official_train": 8
+      }
+    },
+    "dev48": {
+      "instances": 48,
+      "sources": 12,
+      "train_sources": 0,
+      "train_instances": 0,
+      "eligible_after_train_filter": 48,
+      "reasons": {}
+    },
+    "demo": {
+      "instances": 3,
+      "sources": 2,
+      "train_sources": 0,
+      "train_instances": 0,
+      "eligible_after_train_filter": 3,
+      "reasons": {}
+    },
+    "test96": {
+      "instances": 96,
+      "sources": 24,
+      "train_sources": 0,
+      "train_instances": 0,
+      "eligible_after_train_filter": 96,
+      "reasons": {}
+    },
+    "validation180": {
+      "instances": 180,
+      "sources": 60,
+      "train_sources": 0,
+      "train_instances": 0,
+      "eligible_after_train_filter": 180,
+      "reasons": {}
+    },
+    "recovery120": {
+      "instances": 120,
+      "sources": 60,
+      "train_sources": 0,
+      "train_instances": 0,
+      "eligible_after_train_filter": 120,
+      "reasons": {}
+    },
+    "confirm282": {
+      "instances": 282,
+      "sources": 94,
+      "train_sources": 0,
+      "train_instances": 0,
+      "eligible_after_train_filter": 282,
+      "reasons": {}
+    }
+  },
+  "shared_sources": {
+    "dev48/demo": [
+      "DIV2K_0642",
+      "Unsplash_hcVtC5pgZTY"
+    ]
+  },
+  "primary_kept": 282,
+  "primary_removed": 0,
+  "retrain_sources": 22492,
+  "retrain_instances": 89968
+}

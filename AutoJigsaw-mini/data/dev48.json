@@ -1,0 +1,290 @@
+[
+  {
+    "source": "DIV2K_0642",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "1a8f09205748081e354a0e068ea9117da15a7b7dc382e33f51eab0318ded7af5"
+  },
+  {
+    "source": "DIV2K_0642",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "4278fa1b59f5c8ee6f3fd99d76488f5e27054b81442495e1b597d39d14122cd3"
+  },
+  {
+    "source": "DIV2K_0642",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "86d56c9c19fb94683aef451ce14e655106dd520f73be35871e9fe112e0b28bf6"
+  },
+  {
+    "source": "DIV2K_0642",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "1b65f6fc3f9676b4f4215fffa18dcb250ca94314155e8f766a23cc0c49c78267"
+  },
+  {
+    "source": "Unsplash_jJOqBxjwfuA",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "cbcf7e40a17c1510bb92b31abf98f5902b1ee271f5d03d58efe159eec1b74eca"
+  },
+  {
+    "source": "Unsplash_jJOqBxjwfuA",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "b1e16518c6be8adcf4956f3c75b21c2caf0efed0a239558165a174da11754033"
+  },
+  {
+    "source": "Unsplash_jJOqBxjwfuA",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "1e133e1b3c61bbdbd2f538713c226d2143848ad7a98ee09c0256416e207fc238"
+  },
+  {
+    "source": "Unsplash_jJOqBxjwfuA",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "159c61c79c260797513c08ae5f468c473457237a8545b5a0323febaf0c11fe05"
+  },
+  {
+    "source": "Unsplash_KGy1GFeKBu4",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "883cff8daa5b5ad57fe81ae7d08bed65c61b03bf91cf8ceee1eca05af8197b2d"
+  },
+  {
+    "source": "Unsplash_KGy1GFeKBu4",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "024f8aca0c683edc301429642d104b577176237a0ca1c0fc9496211a88898110"
+  },
+  {
+    "source": "Unsplash_KGy1GFeKBu4",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "8000c31f5343a722b6fed6083ee4732245cb8eb820f8901c6011540c818e130c"
+  },
+  {
+    "source": "Unsplash_KGy1GFeKBu4",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "e0204bfb572f1dfb571a89bb7d6d063af7f3bdbe87668eb66a580ae42dac3dba"
+  },
+  {
+    "source": "Unsplash_8DujUEpxazE",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "5185dd0e0dba938643767e7def36a3447300a1b00dac9c18894c54dd33ca57cc"
+  },
+  {
+    "source": "Unsplash_8DujUEpxazE",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "e076263921057752106f3cccc76e1d2408837ec1839d5b2b1a608d402878cc2c"
+  },
+  {
+    "source": "Unsplash_8DujUEpxazE",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "9642be0d14ddd38da6f5bb5ae47d3745de2fdec0fbb5eced62a626f9a2f1a028"
+  },
+  {
+    "source": "Unsplash_8DujUEpxazE",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "cead7d9c9ed5cf870d9c87a2a9c7c21751ab9e8b4ca5b64f5a2c0944a91c5652"
+  },
+  {
+    "source": "Unsplash_Bv16GPrtm0I",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "2a3384bd2956bf166c1de7d363c0b54e9abf7dbb4c2b3c35b0d6667c91a2ffc4"
+  },
+  {
+    "source": "Unsplash_Bv16GPrtm0I",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "df814024e9f813e7e3879cea1290fd397c8acc95659c48f8ef15a0fe4eb074e5"
+  },
+  {
+    "source": "Unsplash_Bv16GPrtm0I",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "f443d9d6bdec1f9d8fccced63aab1ded82d8bf00a75cacc41f627ea0bd0bb313"
+  },
+  {
+    "source": "Unsplash_Bv16GPrtm0I",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "a1db5e82a21258ae35cecde6d3a0d805742415b514b323f57809f5626605c9f7"
+  },
+  {
+    "source": "DIV8K_1212",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "c594726943b3e94dbe837623b6945675b219bf444f28b89ed15f04bc472cff8b"
+  },
+  {
+    "source": "DIV8K_1212",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "303b34401d624e77c879bd2f2d56ab5771756ee620067b0117b16549e82dbd9f"
+  },
+  {
+    "source": "DIV8K_1212",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "9264b5cb485bdc6a05a0686668386f8dd610a272d87bbadf86914f2bebf80e64"
+  },
+  {
+    "source": "DIV8K_1212",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "a5d24c2d3bf336ab5bb1262807475873757295c6cfdb58be68411bc767b5848a"
+  },
+  {
+    "source": "Unsplash_JXcIQbDeQeM",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "4bc51ddc2e65c7cafe11303230961c10aac75fb2e51c5fde30d27ce3337e4a47"
+  },
+  {
+    "source": "Unsplash_JXcIQbDeQeM",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "ce273939d11612b66114a21aea5346c771696424973e6af18786d5ddf0927d71"
+  },
+  {
+    "source": "Unsplash_JXcIQbDeQeM",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "0eee47bf4605ef1e7e8a0a419406cdd00f214ee4fc5bdfd478badeac4b6ad72d"
+  },
+  {
+    "source": "Unsplash_JXcIQbDeQeM",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "5a5dc13c1e4a96b942efa569f1e8092f5ceed361b0e472eaf749987fa1b59d30"
+  },
+  {
+    "source": "Unsplash_XQhnWsv7SUk",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "88ef746edcd72f56a02c8f1546d69eab0206afa465281763c5126258988fba8b"
+  },
+  {
+    "source": "Unsplash_XQhnWsv7SUk",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "f413c3686a4c467d433aee70ce655be11f2ed9094ee3cb3de58b48877fa2fc4d"
+  },
+  {
+    "source": "Unsplash_XQhnWsv7SUk",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "6fd14e772310906744d5db3642042ab4a1f43e5b28aafa07824c905d3649afdd"
+  },
+  {
+    "source": "Unsplash_XQhnWsv7SUk",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "903f9cd9a747a15f21749210104689dd1c6e60da19c1773772a9513d84d52af2"
+  },
+  {
+    "source": "Unsplash_pqeUfCVw5eU",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "b8fc6f1132faab231da781f37a5da54528f3ce0c365bd03f139fa29ff4745b6d"
+  },
+  {
+    "source": "Unsplash_pqeUfCVw5eU",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "098772e4e6eaffd9004349f61cc4bb014b57877fc8ade42763d3bbcbfcd822b9"
+  },
+  {
+    "source": "Unsplash_pqeUfCVw5eU",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "80931bf3097b16928c3fa8899eacf7c22b95bc95962d5a9eab8e5256bee62697"
+  },
+  {
+    "source": "Unsplash_pqeUfCVw5eU",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "ef66986997542e9c654413775a1342cb1a747a843aabc122e7a0ad7a5169d42c"
+  },
+  {
+    "source": "Unsplash_fXik2Do-bB4",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "feb0a3b7d0c058c2db48b9587edb7f8f5bd3f8ee0b2c1823d01198c6c9f36697"
+  },
+  {
+    "source": "Unsplash_fXik2Do-bB4",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "d0fa996bad877792ee6c0264f898599cd660dc22d521408a54967087a5eed06a"
+  },
+  {
+    "source": "Unsplash_fXik2Do-bB4",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "17656a7efdacb10ed06606d1161530447e0f443715562e4c777a0f220832ffcc"
+  },
+  {
+    "source": "Unsplash_fXik2Do-bB4",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "9bb72aa7831f384a49bd5a43b8cd65e640d7ed3ea9e636c1997168ea0ec9b464"
+  },
+  {
+    "source": "Unsplash_SEzVpnp0aYo",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "80783f47426973e417766d71c8f0a8bcc88d6d58a91db727bcc1cff099ef8cd8"
+  },
+  {
+    "source": "Unsplash_SEzVpnp0aYo",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "c91aefdfcf91a82ec49ae20dde3d7074daeccade48ff4cb7d239466b86ebd477"
+  },
+  {
+    "source": "Unsplash_SEzVpnp0aYo",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "fcf879f00630fa402294c1a2d3eac7fa3cf280b253dac5a23994cfa8125261ce"
+  },
+  {
+    "source": "Unsplash_SEzVpnp0aYo",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "a4065996e171b67b97b082613d245ded5fa9f399917653e16cf095f904a3fdb0"
+  },
+  {
+    "source": "Unsplash_hcVtC5pgZTY",
+    "grid": 4,
+    "split": "validation",
+    "layout_sha256": "26bb9e68a4bcaf4d0b856a6fd11d81b74367eac5276f1f1418e0335a15ecfb6a"
+  },
+  {
+    "source": "Unsplash_hcVtC5pgZTY",
+    "grid": 8,
+    "split": "validation",
+    "layout_sha256": "98cc868c1095c546b09dddc0194407b0254bba22495d45221f8db14851f5f474"
+  },
+  {
+    "source": "Unsplash_hcVtC5pgZTY",
+    "grid": 12,
+    "split": "validation",
+    "layout_sha256": "c6fec966a26b92fe24cd3eadfe60406299673d3d5c5dea84c2f7b1802dd6b776"
+  },
+  {
+    "source": "Unsplash_hcVtC5pgZTY",
+    "grid": 16,
+    "split": "validation",
+    "layout_sha256": "da91de0cb2a46f8d825df4169e7e8cccf0fae955df0a27a83eace509a283d1bb"
+  }
+]

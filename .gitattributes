@@ -3,3 +3,6 @@ third_party/patches/*.patch text eol=lf
 # Published evidence hashes must survive Windows checkouts unchanged.
 docs/results/**/*.json text eol=lf
 docs/results/**/*.txt text eol=lf
+# Preserve the exact script and input bytes recorded in the experiment manifests.
+AutoJigsaw-mini/** -text
+experiments/** -text
