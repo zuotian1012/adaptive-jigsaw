@@ -12,28 +12,12 @@ import time
 import numpy as np
 from adaptive_jigsaw.features.seam import cost_tensor
 from adaptive_jigsaw.solvers import accurate, neural_search
-from adaptive_jigsaw.solvers.neural_zolver import board_energy
+from autojigsaw.legality import as_board as _as_board, repair_board
 
 
 ROOT = Path(__file__).resolve().parents[1]
 _SOLVE_LOCK = RLock()  # Upstream Puzzle installs process-global scoring callbacks.
 DIRECTIONS = np.array([[-1, 0], [0, 1], [1, 0], [0, -1]])
-
-
-def _as_board(pieces, size):
-    if len(pieces) != size * size or any(p.get("rotation_quarters") != 0 for p in pieces):
-        return None
-    rows = np.array([p["row"] for p in pieces], dtype=int)
-    cols = np.array([p["col"] for p in pieces], dtype=int)
-    ids = np.array([int(p["piece_id"]) for p in pieces])
-    rows -= rows.min()
-    cols -= cols.min()
-    if (rows.max() >= size or cols.max() >= size or len(set(zip(rows, cols))) != size * size
-            or set(ids) != set(range(size * size))):
-        return None
-    board = np.empty((size, size), dtype=int)
-    board[rows, cols] = ids
-    return board
 
 
 def _energy(board, table):
@@ -44,6 +28,23 @@ def _energy(board, table):
 def _as_pieces(board):
     return [dict(piece_id=str(board[r, c]), row=int(r), col=int(c), rotation_quarters=0)
             for r, c in np.ndindex(board.shape)]
+
+
+def enforce_layout(result, size, kinds=None, table=None):
+    """Normalize finished layouts. Only invalid ones need the CNN seam table."""
+    if result["status"] != "ok":
+        return result
+    pieces = result["pieces"]
+    board = _as_board(pieces, size)
+    if board is not None:
+        return dict(result, pieces=_as_pieces(board), layout_repaired=False)
+    if kinds is None or table is None or len(kinds) != size**2:
+        raise ValueError("Invalid layout requires matching geometry and seam scores")
+    board, diagnostics = repair_board(pieces, kinds, table)
+    fixed = _as_pieces(board)
+    if _as_board(fixed, size) is None:
+        raise RuntimeError("Repair did not produce a permutation")
+    return dict(result, pieces=fixed, layout_repaired=True, repair_details=diagnostics)
 
 
 def static_search(geometry, costs):
@@ -97,6 +98,7 @@ def static_search(geometry, costs):
                           (neural_search, "beam_solve")):
             stack.enter_context(patch.object(mod, name, record(getattr(mod, name), name)))
         result = accurate.accurate(geometry, {"mean": [0.0] * 48})
+    result = enforce_layout(result, size, geometry["kinds"], table)
     result["zolver_trace"] = trace
     result["assembly_seconds"] = time.perf_counter() - start
     # Keep the historical winner first for deterministic ties.

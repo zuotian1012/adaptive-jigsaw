@@ -219,6 +219,10 @@ def build_sample(spec: dict, *, return_geometry: bool = False):
                     png.verify()
                 buffer.seek(0)
                 sample, geometry = extract_layout(buffer, grid)
+        except ExtractionError as exc:
+            exc.layout_sha256 = input_hash
+            exc.target_sha256 = sha256(target).hexdigest()
+            raise
         except (UnidentifiedImageError, OSError, SyntaxError) as exc:
             raise InvalidInputError(f"{spec}: bad PNG ({exc})") from exc
         del image, buffer
@@ -231,4 +235,3 @@ def build_sample(spec: dict, *, return_geometry: bool = False):
                   candidate_recall=np.array(true_edges.sum() / (2 * grid * (grid - 1))),
                   download_seconds=np.array(elapsed))
     return (sample, geometry) if return_geometry else sample
-

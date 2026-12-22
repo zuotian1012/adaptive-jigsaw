@@ -111,6 +111,21 @@ def evaluate_one(model, args, spec=None):
     proposals = add_swap_candidates(candidates,table,geometry["kinds"],args.swap_budget) if args.context else []
     timings["proposal_seconds"] = time.perf_counter()-t
     predictions = {"accurate": original}
+    use_agent = getattr(args,"agent",False)
+    use_rebuild = getattr(args,"rebuild",False) or use_agent
+    use_cycle = getattr(args,"cycle",False) or use_rebuild
+    if getattr(args,"reciprocal",False) or use_cycle:
+        from autojigsaw.reciprocal import refine
+        predictions["reciprocal"] = refine(original,geometry["kinds"],table,candidates)
+    if use_cycle:
+        from autojigsaw.cycles import refine_cycles
+        predictions["cycle"] = refine_cycles(original,predictions["reciprocal"],geometry["kinds"],table,candidates)
+    if use_rebuild:
+        from autojigsaw.rebuild import rebuild
+        predictions["rebuild"] = rebuild(predictions["cycle"],geometry["kinds"],table)
+    if use_agent:
+        from autojigsaw.planner import plan
+        predictions["agent"] = plan(predictions["rebuild"],geometry["kinds"],table)
     for mode in args.context:
         result = rerank(model, state, proposals, static=args.static, mode=mode)
         if result is None:
@@ -148,8 +163,14 @@ def main():
     parser.add_argument("--diagnostic-holes",type=int,default=0,
                         help="Number of post-solve, truth-conditioned placement queries per puzzle")
     parser.add_argument("--device", default="cpu")
+    parser.add_argument("--reciprocal",action="store_true",help="Also run E2 mutual-best confidence refinement")
+    parser.add_argument("--cycle",action="store_true",help="Also evaluate E2 and E3 four-piece loop reasoning")
+    parser.add_argument("--rebuild",action="store_true",help="Also evaluate E2, E3 and E4 local reassembly")
+    parser.add_argument("--agent",action="store_true",help="Evaluate E1 through E5 multi-step search")
     parser.add_argument("--output", type=Path, required=True, help="New directory for records")
     args = parser.parse_args()
+    args.rebuild = args.rebuild or args.agent
+    args.cycle = args.cycle or args.rebuild
     if (args.source or args.layout) and args.grid is None:
         parser.error("The local/remote single-sample mode needs --grid")
     if args.swap_budget < 0 or args.diagnostic_holes < 0:
@@ -168,7 +189,8 @@ def main():
         specs = [dict(split=args.split,grid=args.grid,source=args.source) if args.source else None]
     save(args.output/"settings.json",dict(checkpoint_sha256=digest,static=args.static,context=args.context,
          swap_budget=args.swap_budget,diagnostic_holes=args.diagnostic_holes,device=args.device,
-         inputs=specs,layout=str(args.layout) if args.layout else None))
+         inputs=specs,layout=str(args.layout) if args.layout else None,reciprocal=args.reciprocal or args.cycle,
+         cycle=args.cycle,rebuild=args.rebuild,agent=args.agent))
     rows = []
     for i, spec in enumerate(specs):
         try:
@@ -181,7 +203,16 @@ def main():
     labeled = args.truth is not None or specs[0] is not None
     summary = dict(attempted=len(rows),execution_errors=sum(r["status"] == "error" for r in rows))
     if labeled:
-        for name in ["accurate",*args.context]:
+        variants = ["accurate",*args.context]
+        if args.reciprocal or args.cycle:
+            variants.append("reciprocal")
+        if args.cycle:
+            variants.append("cycle")
+        if args.rebuild:
+            variants.append("rebuild")
+        if args.agent:
+            variants.append("agent")
+        for name in variants:
             metrics = [r.get("metrics",{}).get(name,{}) for r in rows]
             summary[name] = dict(pa=sum(m.get("strict_pa",0) for m in metrics)/len(rows),
                                  em_count=sum(m.get("strict_position_em",0) for m in metrics))
