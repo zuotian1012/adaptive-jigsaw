@@ -1,0 +1,8 @@
+# CPython 3.11 (64-bit). CPU execution is sufficient.
+numpy==1.26.4
+scipy==1.17.1
+opencv-python==4.11.0.86
+Pillow==11.3.0
+requests>=2.31,<3
+numba==0.66.0
+torch==2.12.1

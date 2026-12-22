@@ -1,0 +1,8 @@
+{
+  "panel": "2d1f03fc6588747b462bebb00c4c9cd06aa344958c4ad2091a6e48ce2e649da9",
+  "model": "95db35fb14685733cac4240751058069f6def9515fc04b1ff2665ed1913df576",
+  "seed": 20261220,
+  "eps": 1e-06,
+  "script": "3e9034c502c1ac57f867962c8a00ca5f7a764e42acabf7e22da2379b51285c81",
+  "numpy": "1.26.4"
+}

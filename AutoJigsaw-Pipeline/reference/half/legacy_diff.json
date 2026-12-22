@@ -1,0 +1,79 @@
+[
+ {
+  "id": "8-Unsplash_F1rES0sVuIw",
+  "old_em": 0,
+  "new_em": 1,
+  "old_valid": 0,
+  "new_valid": 1
+ },
+ {
+  "id": "8-Unsplash_Z2gMxgOz3i8",
+  "old_em": 1,
+  "new_em": 0,
+  "old_valid": 1,
+  "new_valid": 1
+ },
+ {
+  "id": "16-DIV2K_0833",
+  "old_em": 1,
+  "new_em": 0,
+  "old_valid": 1,
+  "new_valid": 0
+ },
+ {
+  "id": "16-Unsplash_-uzgaA9LfNw",
+  "old_em": 0,
+  "new_em": 0,
+  "old_valid": 0,
+  "new_valid": 1
+ },
+ {
+  "id": "16-Unsplash_Ho2s540bWiI",
+  "old_em": 1,
+  "new_em": 0,
+  "old_valid": 1,
+  "new_valid": 0
+ },
+ {
+  "id": "16-Unsplash_VdAyo0CkbdQ",
+  "old_em": 0,
+  "new_em": 1,
+  "old_valid": 0,
+  "new_valid": 1
+ },
+ {
+  "id": "16-Unsplash_Wh8geAzoATc",
+  "old_em": 1,
+  "new_em": 0,
+  "old_valid": 1,
+  "new_valid": 0
+ },
+ {
+  "id": "16-Unsplash_ZetO6It7I8w",
+  "old_em": 1,
+  "new_em": 0,
+  "old_valid": 1,
+  "new_valid": 0
+ },
+ {
+  "id": "16-Unsplash_aYCNRZX-1uc",
+  "old_em": 1,
+  "new_em": 0,
+  "old_valid": 1,
+  "new_valid": 0
+ },
+ {
+  "id": "16-Unsplash_j8k4szOyltE",
+  "old_em": 0,
+  "new_em": 0,
+  "old_valid": 1,
+  "new_valid": 0
+ },
+ {
+  "id": "16-Unsplash_nHqz62TdUVA",
+  "old_em": 0,
+  "new_em": 1,
+  "old_valid": 0,
+  "new_valid": 1
+ }
+]

@@ -6,3 +6,4 @@ docs/results/**/*.txt text eol=lf
 # Preserve the exact script and input bytes recorded in the experiment manifests.
 AutoJigsaw-mini/** -text
 experiments/** -text
+AutoJigsaw-Pipeline/** -text

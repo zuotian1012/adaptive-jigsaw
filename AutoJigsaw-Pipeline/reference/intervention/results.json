@@ -1,0 +1,1430 @@
+{
+ "0": {
+  "clean": {
+   "methods": {
+    "one": {
+     "exact": 182.5,
+     "em": 0.9125,
+     "n": 200,
+     "attempts": 70,
+     "wrong_edits": 70,
+     "attempt_rate": 0.0875,
+     "wrong_edit_rate": 0.0875,
+     "ci": [
+      87.625,
+      94.5
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.0
+    },
+    "north": {
+     "exact": 184.0,
+     "em": 0.92,
+     "n": 200,
+     "attempts": 16,
+     "wrong_edits": 16,
+     "attempt_rate": 0.08,
+     "wrong_edit_rate": 0.08,
+     "ci": [
+      88.0,
+      95.5
+     ],
+     "delta_one": 0.0075,
+     "delta_one_ci": [
+      -1.375,
+      3.0
+     ],
+     "precision_given_edit": 0.0
+    },
+    "east": {
+     "exact": 184.0,
+     "em": 0.92,
+     "n": 200,
+     "attempts": 16,
+     "wrong_edits": 16,
+     "attempt_rate": 0.08,
+     "wrong_edit_rate": 0.08,
+     "ci": [
+      87.5,
+      96.0
+     ],
+     "delta_one": 0.0075,
+     "delta_one_ci": [
+      -1.625,
+      3.0
+     ],
+     "precision_given_edit": 0.0
+    },
+    "south": {
+     "exact": 179.0,
+     "em": 0.895,
+     "n": 200,
+     "attempts": 21,
+     "wrong_edits": 21,
+     "attempt_rate": 0.105,
+     "wrong_edit_rate": 0.105,
+     "ci": [
+      85.0,
+      93.5
+     ],
+     "delta_one": -0.0175,
+     "delta_one_ci": [
+      -3.75,
+      0.125
+     ],
+     "precision_given_edit": 0.0
+    },
+    "west": {
+     "exact": 183.0,
+     "em": 0.915,
+     "n": 200,
+     "attempts": 17,
+     "wrong_edits": 17,
+     "attempt_rate": 0.085,
+     "wrong_edit_rate": 0.085,
+     "ci": [
+      87.0,
+      95.5
+     ],
+     "delta_one": 0.0025,
+     "delta_one_ci": [
+      -2.375,
+      2.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "gate4": {
+     "exact": 191.0,
+     "em": 0.955,
+     "n": 200,
+     "attempts": 9,
+     "wrong_edits": 9,
+     "attempt_rate": 0.045,
+     "wrong_edit_rate": 0.045,
+     "ci": [
+      92.0,
+      98.0
+     ],
+     "delta_one": 0.0425,
+     "delta_one_ci": [
+      2.0,
+      6.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "native4": {
+     "exact": 199.0,
+     "em": 0.995,
+     "n": 200,
+     "attempts": 1,
+     "wrong_edits": 1,
+     "attempt_rate": 0.005,
+     "wrong_edit_rate": 0.005,
+     "ci": [
+      98.5,
+      100.0
+     ],
+     "delta_one": 0.0825,
+     "delta_one_ci": [
+      5.125,
+      11.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "agree4": {
+     "exact": 200.0,
+     "em": 1.0,
+     "n": 200,
+     "attempts": 0,
+     "wrong_edits": 0,
+     "attempt_rate": 0.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.0875,
+     "delta_one_ci": [
+      5.5,
+      12.375
+     ],
+     "precision_given_edit": null
+    }
+   },
+   "median_swap_rmse": null,
+   "median_candidates": 624.5
+  },
+  "uniform": {
+   "methods": {
+    "one": {
+     "exact": 187.0,
+     "em": 0.935,
+     "n": 200,
+     "attempts": 786,
+     "wrong_edits": 38,
+     "attempt_rate": 0.9825,
+     "wrong_edit_rate": 0.0475,
+     "ci": [
+      91.75,
+      95.125
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.9516539440203562
+    },
+    "north": {
+     "exact": 183.0,
+     "em": 0.915,
+     "n": 200,
+     "attempts": 194,
+     "wrong_edits": 11,
+     "attempt_rate": 0.97,
+     "wrong_edit_rate": 0.055,
+     "ci": [
+      87.5,
+      95.0
+     ],
+     "delta_one": -0.02,
+     "delta_one_ci": [
+      -5.125,
+      1.0
+     ],
+     "precision_given_edit": 0.9432989690721649
+    },
+    "east": {
+     "exact": 184.0,
+     "em": 0.92,
+     "n": 200,
+     "attempts": 195,
+     "wrong_edits": 11,
+     "attempt_rate": 0.975,
+     "wrong_edit_rate": 0.055,
+     "ci": [
+      88.0,
+      95.5
+     ],
+     "delta_one": -0.015,
+     "delta_one_ci": [
+      -4.625,
+      1.375
+     ],
+     "precision_given_edit": 0.9435897435897436
+    },
+    "south": {
+     "exact": 189.0,
+     "em": 0.945,
+     "n": 200,
+     "attempts": 197,
+     "wrong_edits": 8,
+     "attempt_rate": 0.985,
+     "wrong_edit_rate": 0.04,
+     "ci": [
+      91.0,
+      97.5
+     ],
+     "delta_one": 0.01,
+     "delta_one_ci": [
+      -2.125,
+      3.75
+     ],
+     "precision_given_edit": 0.9593908629441624
+    },
+    "west": {
+     "exact": 192.0,
+     "em": 0.96,
+     "n": 200,
+     "attempts": 200,
+     "wrong_edits": 8,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.04,
+     "ci": [
+      93.0,
+      98.5
+     ],
+     "delta_one": 0.025,
+     "delta_one_ci": [
+      0.0,
+      4.875
+     ],
+     "precision_given_edit": 0.96
+    },
+    "gate4": {
+     "exact": 199.0,
+     "em": 0.995,
+     "n": 200,
+     "attempts": 200,
+     "wrong_edits": 1,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.005,
+     "ci": [
+      98.5,
+      100.0
+     ],
+     "delta_one": 0.06,
+     "delta_one_ci": [
+      4.5,
+      7.625
+     ],
+     "precision_given_edit": 0.995
+    },
+    "native4": {
+     "exact": 200.0,
+     "em": 1.0,
+     "n": 200,
+     "attempts": 200,
+     "wrong_edits": 0,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.065,
+     "delta_one_ci": [
+      4.875,
+      8.25
+     ],
+     "precision_given_edit": 1.0
+    },
+    "agree4": {
+     "exact": 199.0,
+     "em": 0.995,
+     "n": 200,
+     "attempts": 199,
+     "wrong_edits": 0,
+     "attempt_rate": 0.995,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      98.5,
+      100.0
+     ],
+     "delta_one": 0.06,
+     "delta_one_ci": [
+      4.5,
+      7.625
+     ],
+     "precision_given_edit": 1.0
+    }
+   },
+   "median_swap_rmse": 65.93378167346062,
+   "median_candidates": 624.5
+  },
+  "nearest": {
+   "methods": {
+    "one": {
+     "exact": 160.5,
+     "em": 0.8025,
+     "n": 200,
+     "attempts": 704,
+     "wrong_edits": 62,
+     "attempt_rate": 0.88,
+     "wrong_edit_rate": 0.0775,
+     "ci": [
+      76.625,
+      83.5
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.9119318181818182
+    },
+    "north": {
+     "exact": 139.0,
+     "em": 0.695,
+     "n": 200,
+     "attempts": 156,
+     "wrong_edits": 17,
+     "attempt_rate": 0.78,
+     "wrong_edit_rate": 0.085,
+     "ci": [
+      63.0,
+      76.0
+     ],
+     "delta_one": -0.1075,
+     "delta_one_ci": [
+      -16.375,
+      -5.25
+     ],
+     "precision_given_edit": 0.8910256410256411
+    },
+    "east": {
+     "exact": 172.0,
+     "em": 0.86,
+     "n": 200,
+     "attempts": 183,
+     "wrong_edits": 11,
+     "attempt_rate": 0.915,
+     "wrong_edit_rate": 0.055,
+     "ci": [
+      80.5,
+      91.0
+     ],
+     "delta_one": 0.0575,
+     "delta_one_ci": [
+      1.5,
+      9.75
+     ],
+     "precision_given_edit": 0.9398907103825137
+    },
+    "south": {
+     "exact": 165.0,
+     "em": 0.825,
+     "n": 200,
+     "attempts": 181,
+     "wrong_edits": 16,
+     "attempt_rate": 0.905,
+     "wrong_edit_rate": 0.08,
+     "ci": [
+      76.5,
+      88.0
+     ],
+     "delta_one": 0.0225,
+     "delta_one_ci": [
+      -2.5,
+      6.75
+     ],
+     "precision_given_edit": 0.9116022099447514
+    },
+    "west": {
+     "exact": 166.0,
+     "em": 0.83,
+     "n": 200,
+     "attempts": 184,
+     "wrong_edits": 18,
+     "attempt_rate": 0.92,
+     "wrong_edit_rate": 0.09,
+     "ci": [
+      77.5,
+      88.0
+     ],
+     "delta_one": 0.0275,
+     "delta_one_ci": [
+      -1.375,
+      6.625
+     ],
+     "precision_given_edit": 0.9021739130434783
+    },
+    "gate4": {
+     "exact": 195.0,
+     "em": 0.975,
+     "n": 200,
+     "attempts": 197,
+     "wrong_edits": 2,
+     "attempt_rate": 0.985,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      94.0,
+      100.0
+     ],
+     "delta_one": 0.1725,
+     "delta_one_ci": [
+      14.75,
+      20.0
+     ],
+     "precision_given_edit": 0.9898477157360406
+    },
+    "native4": {
+     "exact": 195.0,
+     "em": 0.975,
+     "n": 200,
+     "attempts": 195,
+     "wrong_edits": 0,
+     "attempt_rate": 0.975,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      94.0,
+      100.0
+     ],
+     "delta_one": 0.1725,
+     "delta_one_ci": [
+      14.75,
+      19.875
+     ],
+     "precision_given_edit": 1.0
+    },
+    "agree4": {
+     "exact": 194.0,
+     "em": 0.97,
+     "n": 200,
+     "attempts": 194,
+     "wrong_edits": 0,
+     "attempt_rate": 0.97,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      93.5,
+      99.5
+     ],
+     "delta_one": 0.1675,
+     "delta_one_ci": [
+      14.375,
+      19.25
+     ],
+     "precision_given_edit": 1.0
+    }
+   },
+   "median_swap_rmse": 8.268963419373453,
+   "median_candidates": 624.5
+  }
+ },
+ "8": {
+  "clean": {
+   "methods": {
+    "one": {
+     "exact": 97.75,
+     "em": 0.9775,
+     "n": 100,
+     "attempts": 9,
+     "wrong_edits": 9,
+     "attempt_rate": 0.0225,
+     "wrong_edit_rate": 0.0225,
+     "ci": [
+      95.5,
+      99.5
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.0
+    },
+    "north": {
+     "exact": 99.0,
+     "em": 0.99,
+     "n": 100,
+     "attempts": 1,
+     "wrong_edits": 1,
+     "attempt_rate": 0.01,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      97.0,
+      100.0
+     ],
+     "delta_one": 0.0125,
+     "delta_one_ci": [
+      -1.25,
+      3.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "east": {
+     "exact": 96.0,
+     "em": 0.96,
+     "n": 100,
+     "attempts": 4,
+     "wrong_edits": 4,
+     "attempt_rate": 0.04,
+     "wrong_edit_rate": 0.04,
+     "ci": [
+      92.0,
+      99.0
+     ],
+     "delta_one": -0.0175,
+     "delta_one_ci": [
+      -4.5,
+      0.25
+     ],
+     "precision_given_edit": 0.0
+    },
+    "south": {
+     "exact": 99.0,
+     "em": 0.99,
+     "n": 100,
+     "attempts": 1,
+     "wrong_edits": 1,
+     "attempt_rate": 0.01,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      97.0,
+      100.0
+     ],
+     "delta_one": 0.0125,
+     "delta_one_ci": [
+      0.0,
+      2.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "west": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 3,
+     "wrong_edits": 3,
+     "attempt_rate": 0.03,
+     "wrong_edit_rate": 0.03,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": -0.0075,
+     "delta_one_ci": [
+      -3.0,
+      1.0
+     ],
+     "precision_given_edit": 0.0
+    },
+    "gate4": {
+     "exact": 98.0,
+     "em": 0.98,
+     "n": 100,
+     "attempts": 2,
+     "wrong_edits": 2,
+     "attempt_rate": 0.02,
+     "wrong_edit_rate": 0.02,
+     "ci": [
+      95.0,
+      100.0
+     ],
+     "delta_one": 0.0025,
+     "delta_one_ci": [
+      -2.0,
+      2.25
+     ],
+     "precision_given_edit": 0.0
+    },
+    "native4": {
+     "exact": 100.0,
+     "em": 1.0,
+     "n": 100,
+     "attempts": 0,
+     "wrong_edits": 0,
+     "attempt_rate": 0.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.0225,
+     "delta_one_ci": [
+      0.5,
+      4.5
+     ],
+     "precision_given_edit": null
+    },
+    "agree4": {
+     "exact": 100.0,
+     "em": 1.0,
+     "n": 100,
+     "attempts": 0,
+     "wrong_edits": 0,
+     "attempt_rate": 0.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.0225,
+     "delta_one_ci": [
+      0.5,
+      4.5
+     ],
+     "precision_given_edit": null
+    }
+   },
+   "median_swap_rmse": null,
+   "median_candidates": 45.5
+  },
+  "uniform": {
+   "methods": {
+    "one": {
+     "exact": 91.25,
+     "em": 0.9125,
+     "n": 100,
+     "attempts": 387,
+     "wrong_edits": 22,
+     "attempt_rate": 0.9675,
+     "wrong_edit_rate": 0.055,
+     "ci": [
+      88.25,
+      93.756
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.9431524547803618
+    },
+    "north": {
+     "exact": 91.0,
+     "em": 0.91,
+     "n": 100,
+     "attempts": 95,
+     "wrong_edits": 4,
+     "attempt_rate": 0.95,
+     "wrong_edit_rate": 0.04,
+     "ci": [
+      85.0,
+      96.0
+     ],
+     "delta_one": -0.0025,
+     "delta_one_ci": [
+      -5.25,
+      4.25
+     ],
+     "precision_given_edit": 0.9578947368421052
+    },
+    "east": {
+     "exact": 87.0,
+     "em": 0.87,
+     "n": 100,
+     "attempts": 95,
+     "wrong_edits": 8,
+     "attempt_rate": 0.95,
+     "wrong_edit_rate": 0.08,
+     "ci": [
+      80.0,
+      93.0
+     ],
+     "delta_one": -0.0425,
+     "delta_one_ci": [
+      -10.0,
+      0.756
+     ],
+     "precision_given_edit": 0.9157894736842105
+    },
+    "south": {
+     "exact": 92.0,
+     "em": 0.92,
+     "n": 100,
+     "attempts": 97,
+     "wrong_edits": 5,
+     "attempt_rate": 0.97,
+     "wrong_edit_rate": 0.05,
+     "ci": [
+      86.0,
+      97.0
+     ],
+     "delta_one": 0.0075,
+     "delta_one_ci": [
+      -4.25,
+      5.5
+     ],
+     "precision_given_edit": 0.9484536082474226
+    },
+    "west": {
+     "exact": 95.0,
+     "em": 0.95,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 5,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.05,
+     "ci": [
+      90.0,
+      99.0
+     ],
+     "delta_one": 0.0375,
+     "delta_one_ci": [
+      -0.25,
+      7.25
+     ],
+     "precision_given_edit": 0.95
+    },
+    "gate4": {
+     "exact": 99.0,
+     "em": 0.99,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 1,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      97.0,
+      100.0
+     ],
+     "delta_one": 0.0775,
+     "delta_one_ci": [
+      5.25,
+      10.25
+     ],
+     "precision_given_edit": 0.99
+    },
+    "native4": {
+     "exact": 100.0,
+     "em": 1.0,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 0,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.0875,
+     "delta_one_ci": [
+      6.244,
+      11.75
+     ],
+     "precision_given_edit": 1.0
+    },
+    "agree4": {
+     "exact": 99.0,
+     "em": 0.99,
+     "n": 100,
+     "attempts": 99,
+     "wrong_edits": 0,
+     "attempt_rate": 0.99,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      97.0,
+      100.0
+     ],
+     "delta_one": 0.0775,
+     "delta_one_ci": [
+      5.25,
+      10.25
+     ],
+     "precision_given_edit": 1.0
+    }
+   },
+   "median_swap_rmse": 62.77752062657754,
+   "median_candidates": 45.5
+  },
+  "nearest": {
+   "methods": {
+    "one": {
+     "exact": 79.25,
+     "em": 0.7925,
+     "n": 100,
+     "attempts": 332,
+     "wrong_edits": 15,
+     "attempt_rate": 0.83,
+     "wrong_edit_rate": 0.0375,
+     "ci": [
+      75.5,
+      82.5
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.9548192771084337
+    },
+    "north": {
+     "exact": 66.0,
+     "em": 0.66,
+     "n": 100,
+     "attempts": 69,
+     "wrong_edits": 3,
+     "attempt_rate": 0.69,
+     "wrong_edit_rate": 0.03,
+     "ci": [
+      56.0,
+      75.0
+     ],
+     "delta_one": -0.1325,
+     "delta_one_ci": [
+      -21.75,
+      -5.0
+     ],
+     "precision_given_edit": 0.9565217391304348
+    },
+    "east": {
+     "exact": 84.0,
+     "em": 0.84,
+     "n": 100,
+     "attempts": 88,
+     "wrong_edits": 4,
+     "attempt_rate": 0.88,
+     "wrong_edit_rate": 0.04,
+     "ci": [
+      76.0,
+      91.0
+     ],
+     "delta_one": 0.0475,
+     "delta_one_ci": [
+      -2.0,
+      11.0
+     ],
+     "precision_given_edit": 0.9545454545454546
+    },
+    "south": {
+     "exact": 85.0,
+     "em": 0.85,
+     "n": 100,
+     "attempts": 86,
+     "wrong_edits": 1,
+     "attempt_rate": 0.86,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      78.0,
+      92.0
+     ],
+     "delta_one": 0.0575,
+     "delta_one_ci": [
+      -0.75,
+      11.75
+     ],
+     "precision_given_edit": 0.9883720930232558
+    },
+    "west": {
+     "exact": 82.0,
+     "em": 0.82,
+     "n": 100,
+     "attempts": 89,
+     "wrong_edits": 7,
+     "attempt_rate": 0.89,
+     "wrong_edit_rate": 0.07,
+     "ci": [
+      74.0,
+      89.0
+     ],
+     "delta_one": 0.0275,
+     "delta_one_ci": [
+      -4.0,
+      9.0
+     ],
+     "precision_given_edit": 0.9213483146067416
+    },
+    "gate4": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 98,
+     "wrong_edits": 1,
+     "attempt_rate": 0.98,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": 0.1775,
+     "delta_one_ci": [
+      15.5,
+      20.0
+     ],
+     "precision_given_edit": 0.9897959183673469
+    },
+    "native4": {
+     "exact": 98.0,
+     "em": 0.98,
+     "n": 100,
+     "attempts": 98,
+     "wrong_edits": 0,
+     "attempt_rate": 0.98,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      95.0,
+      100.0
+     ],
+     "delta_one": 0.1875,
+     "delta_one_ci": [
+      16.0,
+      21.5
+     ],
+     "precision_given_edit": 1.0
+    },
+    "agree4": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 97,
+     "wrong_edits": 0,
+     "attempt_rate": 0.97,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": 0.1775,
+     "delta_one_ci": [
+      15.5,
+      20.0
+     ],
+     "precision_given_edit": 1.0
+    }
+   },
+   "median_swap_rmse": 12.94086437312734,
+   "median_candidates": 45.5
+  }
+ },
+ "16": {
+  "clean": {
+   "methods": {
+    "one": {
+     "exact": 84.75,
+     "em": 0.8475,
+     "n": 100,
+     "attempts": 61,
+     "wrong_edits": 61,
+     "attempt_rate": 0.1525,
+     "wrong_edit_rate": 0.1525,
+     "ci": [
+      78.75,
+      90.25
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.0
+    },
+    "north": {
+     "exact": 85.0,
+     "em": 0.85,
+     "n": 100,
+     "attempts": 15,
+     "wrong_edits": 15,
+     "attempt_rate": 0.15,
+     "wrong_edit_rate": 0.15,
+     "ci": [
+      78.0,
+      92.0
+     ],
+     "delta_one": 0.0025,
+     "delta_one_ci": [
+      -3.25,
+      3.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "east": {
+     "exact": 88.0,
+     "em": 0.88,
+     "n": 100,
+     "attempts": 12,
+     "wrong_edits": 12,
+     "attempt_rate": 0.12,
+     "wrong_edit_rate": 0.12,
+     "ci": [
+      81.0,
+      94.0
+     ],
+     "delta_one": 0.0325,
+     "delta_one_ci": [
+      -0.25,
+      6.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "south": {
+     "exact": 80.0,
+     "em": 0.8,
+     "n": 100,
+     "attempts": 20,
+     "wrong_edits": 20,
+     "attempt_rate": 0.2,
+     "wrong_edit_rate": 0.2,
+     "ci": [
+      72.0,
+      87.0
+     ],
+     "delta_one": -0.0475,
+     "delta_one_ci": [
+      -8.75,
+      -1.0
+     ],
+     "precision_given_edit": 0.0
+    },
+    "west": {
+     "exact": 86.0,
+     "em": 0.86,
+     "n": 100,
+     "attempts": 14,
+     "wrong_edits": 14,
+     "attempt_rate": 0.14,
+     "wrong_edit_rate": 0.14,
+     "ci": [
+      79.0,
+      92.0
+     ],
+     "delta_one": 0.0125,
+     "delta_one_ci": [
+      -3.0,
+      5.5
+     ],
+     "precision_given_edit": 0.0
+    },
+    "gate4": {
+     "exact": 93.0,
+     "em": 0.93,
+     "n": 100,
+     "attempts": 7,
+     "wrong_edits": 7,
+     "attempt_rate": 0.07,
+     "wrong_edit_rate": 0.07,
+     "ci": [
+      88.0,
+      97.0
+     ],
+     "delta_one": 0.0825,
+     "delta_one_ci": [
+      4.25,
+      12.75
+     ],
+     "precision_given_edit": 0.0
+    },
+    "native4": {
+     "exact": 99.0,
+     "em": 0.99,
+     "n": 100,
+     "attempts": 1,
+     "wrong_edits": 1,
+     "attempt_rate": 0.01,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      97.0,
+      100.0
+     ],
+     "delta_one": 0.1425,
+     "delta_one_ci": [
+      9.0,
+      20.25
+     ],
+     "precision_given_edit": 0.0
+    },
+    "agree4": {
+     "exact": 100.0,
+     "em": 1.0,
+     "n": 100,
+     "attempts": 0,
+     "wrong_edits": 0,
+     "attempt_rate": 0.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.1525,
+     "delta_one_ci": [
+      9.75,
+      21.25
+     ],
+     "precision_given_edit": null
+    }
+   },
+   "median_swap_rmse": null,
+   "median_candidates": 1232.5
+  },
+  "uniform": {
+   "methods": {
+    "one": {
+     "exact": 95.75,
+     "em": 0.9575,
+     "n": 100,
+     "attempts": 399,
+     "wrong_edits": 16,
+     "attempt_rate": 0.9975,
+     "wrong_edit_rate": 0.04,
+     "ci": [
+      93.75,
+      97.5
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.9598997493734336
+    },
+    "north": {
+     "exact": 92.0,
+     "em": 0.92,
+     "n": 100,
+     "attempts": 99,
+     "wrong_edits": 7,
+     "attempt_rate": 0.99,
+     "wrong_edit_rate": 0.07,
+     "ci": [
+      86.0,
+      97.0
+     ],
+     "delta_one": -0.0375,
+     "delta_one_ci": [
+      -8.25,
+      0.25
+     ],
+     "precision_given_edit": 0.9292929292929293
+    },
+    "east": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 3,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.03,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": 0.0125,
+     "delta_one_ci": [
+      -1.75,
+      4.0
+     ],
+     "precision_given_edit": 0.97
+    },
+    "south": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 3,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.03,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": 0.0125,
+     "delta_one_ci": [
+      -2.25,
+      4.25
+     ],
+     "precision_given_edit": 0.97
+    },
+    "west": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 3,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.03,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": 0.0125,
+     "delta_one_ci": [
+      -2.25,
+      4.25
+     ],
+     "precision_given_edit": 0.97
+    },
+    "gate4": {
+     "exact": 100.0,
+     "em": 1.0,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 0,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.0425,
+     "delta_one_ci": [
+      2.5,
+      6.25
+     ],
+     "precision_given_edit": 1.0
+    },
+    "native4": {
+     "exact": 100.0,
+     "em": 1.0,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 0,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.0425,
+     "delta_one_ci": [
+      2.5,
+      6.25
+     ],
+     "precision_given_edit": 1.0
+    },
+    "agree4": {
+     "exact": 100.0,
+     "em": 1.0,
+     "n": 100,
+     "attempts": 100,
+     "wrong_edits": 0,
+     "attempt_rate": 1.0,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      100.0,
+      100.0
+     ],
+     "delta_one": 0.0425,
+     "delta_one_ci": [
+      2.5,
+      6.25
+     ],
+     "precision_given_edit": 1.0
+    }
+   },
+   "median_swap_rmse": 68.0205065297017,
+   "median_candidates": 1232.5
+  },
+  "nearest": {
+   "methods": {
+    "one": {
+     "exact": 81.25,
+     "em": 0.8125,
+     "n": 100,
+     "attempts": 372,
+     "wrong_edits": 47,
+     "attempt_rate": 0.93,
+     "wrong_edit_rate": 0.1175,
+     "ci": [
+      76.5,
+      85.75
+     ],
+     "delta_one": 0.0,
+     "delta_one_ci": [
+      0.0,
+      0.0
+     ],
+     "precision_given_edit": 0.8736559139784946
+    },
+    "north": {
+     "exact": 73.0,
+     "em": 0.73,
+     "n": 100,
+     "attempts": 87,
+     "wrong_edits": 14,
+     "attempt_rate": 0.87,
+     "wrong_edit_rate": 0.14,
+     "ci": [
+      64.0,
+      82.0
+     ],
+     "delta_one": -0.0825,
+     "delta_one_ci": [
+      -15.0,
+      -1.5
+     ],
+     "precision_given_edit": 0.8390804597701149
+    },
+    "east": {
+     "exact": 88.0,
+     "em": 0.88,
+     "n": 100,
+     "attempts": 95,
+     "wrong_edits": 7,
+     "attempt_rate": 0.95,
+     "wrong_edit_rate": 0.07,
+     "ci": [
+      81.0,
+      94.0
+     ],
+     "delta_one": 0.0675,
+     "delta_one_ci": [
+      1.75,
+      11.5
+     ],
+     "precision_given_edit": 0.9263157894736842
+    },
+    "south": {
+     "exact": 80.0,
+     "em": 0.8,
+     "n": 100,
+     "attempts": 95,
+     "wrong_edits": 15,
+     "attempt_rate": 0.95,
+     "wrong_edit_rate": 0.15,
+     "ci": [
+      72.0,
+      88.0
+     ],
+     "delta_one": -0.0125,
+     "delta_one_ci": [
+      -8.25,
+      5.5
+     ],
+     "precision_given_edit": 0.8421052631578947
+    },
+    "west": {
+     "exact": 84.0,
+     "em": 0.84,
+     "n": 100,
+     "attempts": 95,
+     "wrong_edits": 11,
+     "attempt_rate": 0.95,
+     "wrong_edit_rate": 0.11,
+     "ci": [
+      77.0,
+      91.0
+     ],
+     "delta_one": 0.0275,
+     "delta_one_ci": [
+      -2.5,
+      7.75
+     ],
+     "precision_given_edit": 0.8842105263157894
+    },
+    "gate4": {
+     "exact": 98.0,
+     "em": 0.98,
+     "n": 100,
+     "attempts": 99,
+     "wrong_edits": 1,
+     "attempt_rate": 0.99,
+     "wrong_edit_rate": 0.01,
+     "ci": [
+      95.0,
+      100.0
+     ],
+     "delta_one": 0.1675,
+     "delta_one_ci": [
+      12.75,
+      21.0
+     ],
+     "precision_given_edit": 0.98989898989899
+    },
+    "native4": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 97,
+     "wrong_edits": 0,
+     "attempt_rate": 0.97,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": 0.1575,
+     "delta_one_ci": [
+      12.0,
+      19.75
+     ],
+     "precision_given_edit": 1.0
+    },
+    "agree4": {
+     "exact": 97.0,
+     "em": 0.97,
+     "n": 100,
+     "attempts": 97,
+     "wrong_edits": 0,
+     "attempt_rate": 0.97,
+     "wrong_edit_rate": 0.0,
+     "ci": [
+      93.0,
+      100.0
+     ],
+     "delta_one": 0.1575,
+     "delta_one_ci": [
+      12.0,
+      19.75
+     ],
+     "precision_given_edit": 1.0
+    }
+   },
+   "median_swap_rmse": 4.094414233432779,
+   "median_candidates": 1232.5
+  }
+ }
+}
